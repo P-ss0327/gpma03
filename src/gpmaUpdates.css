@@ -1,0 +1,1378 @@
+@media(min-width:1120px){
+  .masthead .header-search-actions{--header-control-height:36px}
+  .masthead .header-search-actions .search,
+  .masthead .header-search-actions .member-login-link{
+    box-sizing:border-box;
+    height:var(--header-control-height);
+    min-height:0;
+  }
+  .masthead .header-search-actions .search :is(input,button){
+    box-sizing:border-box;
+    height:100%;
+    min-height:0;
+    padding-block:0;
+  }
+  .masthead .header-search-actions .member-login-link{padding-inline:12px}
+}
+.gpma-account-links{display:flex;align-items:center;gap:8px;flex:none;flex-wrap:wrap}
+.gpma-account-menu{position:relative;flex:none;z-index:25}
+.gpma-account-menu summary{list-style:none;cursor:pointer}
+.gpma-account-menu summary::-webkit-details-marker{display:none}
+.gpma-account-menu summary span{max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gpma-account-dropdown{position:absolute;right:0;top:calc(100% + 5px);width:150px;display:grid;background:white;border:1px solid var(--site-line);border-radius:3px;box-shadow:0 6px 18px #0b315714}
+.gpma-account-dropdown :is(a,button){display:flex;align-items:center;gap:6px;text-align:left;padding:10px 14px;background:none;border:0;color:var(--site-ink);font:inherit;cursor:pointer}
+.gpma-account-dropdown :is(a,button):hover{background:var(--site-page);color:var(--brand)}
+.gpma-readonly-profile{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.gpma-readonly-profile dt{display:flex;align-items:center;gap:5px}
+.gpma-readonly-profile dd{margin:6px 0 0;padding:10px;background:var(--site-page);border:1px solid var(--site-line);overflow-wrap:anywhere}
+.gpma-readonly-profile + a{margin-bottom:22px}
+.gpma-notice-bar{order:-1;width:100%;background:#eff6fc;border-bottom:1px solid var(--site-line);color:var(--site-ink);font-size:13px}
+.masthead:has(.gpma-notice-bar){display:flex;flex-direction:column;height:auto}
+.gpma-notice-bar .shell{min-height:36px;display:flex;gap:12px;align-items:center}
+.gpma-notice-bar strong{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gpma-notice-bar :is(a,button){flex:none;color:var(--brand)}
+.gpma-notice-bar button{display:grid;place-items:center;background:transparent;border:0;cursor:pointer}
+.gpma-notice-actions,.gpma-notice-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gpma-notice-actions{justify-content:flex-end;margin-top:10px}
+.site-announcement .gpma-notice-actions :is(button,a){min-height:32px;font-size:13px;line-height:20px;padding:4px 12px}
+.site-announcement:has(.gpma-notice-actions) .site-announcement-image{height:55px}
+.gpma-notice-article{padding:20px 0;line-height:1.8}
+.gpma-notice-article p{white-space:pre-line}
+.gpma-notice-article img{display:block;max-width:100%;max-height:300px;object-fit:contain;margin:16px 0}
+.gpma-notice-meta{font-size:13px;color:var(--site-muted)}
+.gpma-notice-label{padding:2px 6px;border:1px solid var(--site-line);background:var(--site-page);color:var(--brand);border-radius:3px}
+.gpma-message-tabs{display:flex;gap:16px;border-bottom:1px solid var(--site-line)}
+.gpma-message-tabs button{display:flex;gap:6px;align-items:center;padding:12px 8px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--site-ink);cursor:pointer}
+.gpma-message-tabs button[aria-pressed=true]{border-color:var(--brand);color:var(--brand)}
+.gpma-message-list{list-style:none;margin:0;padding:0}
+.gpma-message-list li{padding:16px 0;border-bottom:1px solid var(--site-line)}
+.gpma-message-list li>a{display:inline-block;margin:8px 0 4px;font-weight:600;color:var(--site-ink)}
+.gpma-message-list li>a:hover{color:var(--brand)}
+.gpma-message-list p{margin:4px 0;color:var(--site-muted)}
+.gpma-application-catalog article h2,.gpma-template-guide a{display:flex;align-items:center;gap:8px}
+.gpma-template-guide{margin:0 24px}
+.gpma-template-guide a{color:var(--brand)}
+.gpma-application-table{overflow:auto;margin:0 24px}
+.gpma-application-table table{width:100%;min-width:690px;border-collapse:collapse;font-size:14px}
+.gpma-application-table :is(td,th){padding:12px 10px;text-align:left;border-bottom:1px solid var(--site-line)}
+.gpma-application-table th{background:var(--site-page);font-weight:600}
+.gpma-application-table td:last-child{white-space:nowrap}
+.gpma-application-table td button{margin-left:8px}
+.gpma-application-detail{display:grid;grid-template-columns:minmax(0,2fr) minmax(180px,1fr);gap:18px;align-items:start}
+.gpma-application-progress{margin-top:16px;padding:16px;border:1px solid var(--site-line)}
+.gpma-application-progress h2{font-size:17px;margin:0}
+.gpma-application-progress ol{margin:12px 0;padding-left:18px}
+.gpma-application-progress li{padding:5px 0}
+.gpma-application-progress time{display:block;color:var(--site-muted);font-size:13px}
+.gpma-application-progress p{margin:0;font-size:13px;color:var(--site-muted)}
+.gpma-related-reading{margin-top:22px;padding-top:12px;border-top:1px solid var(--site-line)}
+.gpma-download-sort{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0;color:var(--site-muted)}
+.gpma-download-sort select{min-height:36px;border:1px solid var(--site-line);background:white;color:var(--site-ink);padding:0 8px}
+@media(max-width:767px){
+  .gpma-notice-bar .shell{gap:6px}
+  .gpma-notice-bar .shell>span,.gpma-notice-bar .shell>a:nth-last-child(2){display:none}
+  .gpma-account-links{gap:4px}
+  .gpma-account-links .member-login-link{padding-inline:5px}
+  .gpma-account-menu summary span{max-width:100px}
+  .gpma-notice-page{padding:15px}
+  .gpma-application-detail,.gpma-readonly-profile{grid-template-columns:1fr}
+  .gpma-application-progress{margin:0 15px 10px}
+  .gpma-application-table{margin-inline:12px}
+}
+@media(max-width:1119px){
+  .masthead .gpma-account-links .gpma-register-link{display:none}
+  .masthead .gpma-account-menu{position:static}
+  .masthead .gpma-account-menu summary svg:last-child{display:none}
+  .masthead .gpma-account-dropdown{right:32px;top:48px}
+}
+
+.gpma-member-application{display:grid;gap:16px;padding:16px 0 24px}
+.gpma-member-application :is(h2,h3,p,ul){margin:0}
+.gpma-member-application :is(p,li){color:var(--site-muted);line-height:1.7}
+.gpma-member-application-heading,.gpma-science-heading{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.news-page-content>header.gpma-member-application-heading{height:auto;min-height:38px;padding-bottom:10px}
+.gpma-member-application-heading .member-secondary,.gpma-science-heading .member-primary{min-height:36px;padding:5px 14px}
+.gpma-member-application .gpma-application-login-note{padding:9px 12px;background:#edf6fc;border:0}
+.gpma-application-login-note a,.gpma-template-row a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.gpma-science-heading h2{display:flex;align-items:center;gap:10px;font-size:20px}
+.gpma-online-label{display:inline-flex;align-items:center;background:#e7f2fc;color:#175789;border-radius:3px;padding:2px 8px;font-size:12px;font-weight:600}
+.gpma-application-info{margin-top:16px;border:1px solid var(--site-line)}
+.gpma-application-guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gpma-application-guides section{min-width:0;padding:16px 18px}
+.gpma-application-guides section+section{border-left:1px solid var(--site-line)}
+.gpma-application-guides h3{font-size:15px;margin-bottom:10px}
+.gpma-application-guides ul{padding:0;list-style:none}
+.gpma-application-guides li{position:relative;padding:6px 0 6px 13px;color:var(--site-ink)}
+.gpma-application-guides li::before{content:"";position:absolute;left:0;top:15px;width:5px;height:5px;border-radius:50%;background:#5283a8}
+.gpma-template-row{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;padding:6px 0;line-height:1.7}
+.gpma-template-row small{margin-left:6px;font-size:12px;color:var(--site-muted)}
+.gpma-template-row a{white-space:nowrap}
+.gpma-submission-note{padding:6px 0}
+.gpma-approval-flow{display:flex;align-items:baseline;gap:8px 18px;flex-wrap:wrap;padding:12px 18px;border-top:1px solid var(--site-line)}
+.gpma-approval-flow ol{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.gpma-approval-flow li+li::before{content:"›";margin-right:12px;color:var(--site-muted)}
+@media(max-width:640px){
+  .gpma-application-guides{grid-template-columns:1fr}
+  .gpma-application-guides section+section{border-left:0;border-top:1px solid var(--site-line)}
+}
+
+/* 科技奖申请：复用官网二级页面、控件与按钮，紧凑双栏。 */
+.news-page-content>header.gpma-science-form-heading{display:flex;align-items:center;flex-wrap:wrap;gap:10px;height:auto;min-height:38px;padding-bottom:10px}
+.gpma-science-form-heading h1{flex:none}
+.gpma-science-form-heading .gpma-unsubmitted{background:#edf5fc;color:var(--brand);flex:none}
+.gpma-science-form-note,.gpma-science-profile-note{color:var(--site-muted);font-size:13px;line-height:1.7;font-weight:400}
+.gpma-science-form .application-form-section{margin:24px 0 0;padding:0;border:0}
+.gpma-science-form .application-form-section>h2{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px;margin:0 0 16px;font-size:16px}
+.gpma-science-form .application-fields{width:100%;margin:0;gap:10px 24px}
+.gpma-science-form .gpma-science-basic-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:1280px){
+  .gpma-science-form .gpma-science-professional-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gpma-science-form .gpma-science-professional-fields>label{grid-column:1/-1}
+  .gpma-science-form .gpma-science-professional-fields>.gpma-field-awardCategory{grid-column:1}
+}
+.gpma-science-form .application-fields label{grid-template-columns:160px minmax(0,1fr);align-items:center;gap:4px 10px;min-width:0;margin:0}
+.gpma-science-form .application-fields label>span{padding:0;text-align:right;font-weight:400;line-height:1.5;white-space:nowrap}
+.gpma-science-form .application-fields label.gpma-science-textarea{align-items:start}
+.gpma-science-form .gpma-science-textarea>span{padding-top:8px}
+.gpma-science-form .application-fields :is(input,select){height:44px;padding:6px 10px}
+.application-content .gpma-science-form .application-fields input:enabled:not([readonly]):focus {
+  background: var(--site-surface);
+  border-color: var(--brand);
+  box-shadow: none;
+}
+.application-content .gpma-science-form .application-fields input:enabled:not([readonly]):is(:autofill, :-webkit-autofill) {
+  box-shadow: inset 0 0 0 1000px var(--site-surface);
+  -webkit-text-fill-color: var(--site-ink);
+  caret-color: var(--site-ink);
+}
+.gpma-science-form .application-fields textarea{padding:8px 10px;min-height:92px;line-height:1.65}
+.gpma-science-form .application-fields textarea[rows="2"]{min-height:64px}
+.gpma-science-form .application-fields input[readonly]{background:#f2f6f9;color:var(--site-muted);cursor:default}
+.gpma-science-form .application-fields input[readonly]::placeholder{color:#8a9aa6}
+.gpma-science-form .gpma-field-awardCategory .gpma-select{max-width:none}
+.gpma-birth-month{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
+.gpma-science-form .gpma-birth-month .gpma-select:disabled{background:#f2f6f9;color:var(--site-muted);cursor:not-allowed}
+.gpma-science-form .gpma-science-upload-note{display:flex;align-items:flex-start;gap:8px;margin:0 0 12px;padding:10px 12px;background:#edf6fc;color:var(--site-muted);border:0;font-size:13px;line-height:1.65}
+.gpma-science-upload-note svg{color:var(--brand);flex:none;margin-top:2px}
+.gpma-science-attachments{display:grid;gap:8px}
+.gpma-science-attachment{padding:10px 12px;border:1px dashed var(--site-line);border-radius:3px;background:#f8fafc}
+.gpma-science-attachment-row{display:flex;align-items:center;gap:8px;min-height:24px}
+.gpma-science-attachment-row>svg{color:var(--brand);flex:none}
+.gpma-science-attachment-info{display:flex;flex:1;align-items:baseline;flex-wrap:wrap;gap:4px 10px;min-width:0;font-size:13px;line-height:1.7}
+.gpma-science-attachment-info strong{font-weight:500;color:var(--site-ink)}
+.gpma-science-attachment-info b{color:var(--site-danger);font-weight:400}
+.gpma-science-attachment-info>span{color:var(--site-muted);overflow-wrap:anywhere}
+.gpma-science-file-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;white-space:nowrap}
+.gpma-science-attachment .gpma-science-file-actions > :is(a,button){display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;color:var(--brand);font:400 13px/20px var(--site-font);height:24px;min-height:24px;padding:0;margin:0;background:none;border:0;cursor:pointer;vertical-align:middle}
+.gpma-science-file-actions a:hover,.gpma-science-file-actions button:hover{text-decoration:underline;text-underline-offset:3px}
+.gpma-science-attachment .application-error{margin:5px 0 0 25px}
+.gpma-science-file-types{font-size:12px;color:var(--site-muted);margin:8px 0 0}
+.gpma-science-form .gpma-science-declarations{margin-top:20px}
+.gpma-science-form .gpma-science-declarations h2{margin-bottom:10px}
+.gpma-science-form .gpma-science-declarations .application-confirm{margin:0 0 8px;gap:8px;align-items:flex-start;font-size:13px;line-height:1.7;color:var(--site-muted)}
+.gpma-science-declarations input[type=checkbox]{width:15px;height:15px;accent-color:var(--brand);margin:3px 0 0}
+.gpma-science-form .gpma-science-actions{margin:16px 0 0;padding:12px 0 0;gap:10px;border-top:1px solid var(--site-line)}
+.gpma-science-form .gpma-science-actions :is(.member-secondary,.member-primary){min-height:36px;padding:6px 14px}
+@media(max-width:1279px){
+  .gpma-science-form .gpma-science-basic-fields{grid-template-columns:minmax(0,1fr)}
+  .gpma-science-form .application-fields label{grid-template-columns:160px minmax(0,1fr)}
+  .gpma-science-form .application-fields label>small{grid-column:2}
+}
+@media(max-width:640px){
+  .news-page-content>header.gpma-science-form-heading{gap:8px}
+  .gpma-science-form-note{flex-basis:100%}
+  .gpma-science-form .application-fields label{grid-template-columns:minmax(0,1fr);gap:6px}
+  .gpma-science-form .application-fields label>span{text-align:left;padding:0}
+  .gpma-science-form .application-fields label>small{grid-column:1}
+  .gpma-science-form .application-fields :is(input,select){font-size:16px;height:40px}
+  .gpma-science-form .gpma-field-awardCategory .gpma-select{max-width:none}
+  .gpma-science-attachment-row{flex-wrap:wrap}
+  .gpma-science-attachment-info{flex:1 1 calc(100% - 30px)}
+  .gpma-science-file-actions{padding-left:25px;gap:16px}
+}
+
+/* Login shares the same breadcrumb, sidebar, page background and section header as member applications. */
+.news-page-layout .member-page-content.gpma-login-card{min-height:440px}
+.gpma-login-card .member-page-body.gpma-login-body{width:100%;max-width:var(--site-auth-width);margin:26px auto 34px}
+.gpma-login-intro{font-size:13px;color:var(--site-muted);line-height:1.8;margin:0 0 20px}
+.gpma-login-card .member-auth-form{gap:16px}
+.gpma-login-card .member-auth-form label{gap:8px;font-size:14px;line-height:20px;color:var(--site-ink);font-weight:400}
+.gpma-login-card .gpma-login-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:4px}
+.member-page .gpma-login-card .gpma-login-actions .member-login-submit{width:auto;min-width:86px;min-height:36px;padding:5px 14px;font-size:14px;font-weight:400}
+.gpma-login-actions a{font-size:13px;color:var(--brand);text-decoration:none}
+.gpma-login-actions a:hover{text-decoration:underline;text-underline-offset:3px}
+.gpma-login-register{margin-left:auto;font-size:12px;color:var(--site-muted)}
+.gpma-login-tip{box-sizing:border-box;margin:16px 0 0;padding:9px 12px;border:0;background:#edf6fc;font-size:13px;color:var(--site-muted);line-height:1.7}
+.gpma-login-tip strong{font-weight:600;color:var(--brand)}
+@media(max-width:640px){
+  .news-page-layout .member-page-content.gpma-login-card{min-height:0}
+  .gpma-login-card .member-page-body.gpma-login-body{margin:16px 0 20px}
+  .gpma-login-card .gpma-login-actions{gap:10px}
+  .gpma-login-register{margin-left:auto}
+}
+
+/* The notice is an extra row, not part of the masthead's original height. */
+@media(min-width:1120px){
+  .masthead:has(.gpma-notice-bar)>.masthead-inner{
+    height:var(--masthead-height,122px);
+    min-height:var(--masthead-height,122px);
+    flex:none;
+  }
+}
+
+/* Account dropdown follows the prototype and must sit above the navigation. */
+.masthead:has(.gpma-account-menu[open]){position:relative;z-index:40;overflow:visible}
+.masthead:has(.gpma-account-menu[open]) .masthead-inner,
+.masthead:has(.gpma-account-menu[open]) .header-tools,
+.masthead:has(.gpma-account-menu[open]) .header-search-actions{overflow:visible}
+.gpma-account-menu[open]{z-index:50}
+.masthead .gpma-account-menu .gpma-account-dropdown{min-width:150px;width:max-content;padding:5px 0;z-index:51}
+.masthead .gpma-account-dropdown :is(a,button){box-sizing:border-box;display:flex;justify-content:center;align-items:center;width:100%;min-height:34px;padding:7px 18px;line-height:20px;font-size:14px;font-weight:400;white-space:nowrap}
+@media(min-width:1120px){
+  .masthead .gpma-account-menu{max-width:280px}
+  .masthead .gpma-account-menu summary.member-login-link{width:max-content;max-width:100%;gap:8px;justify-content:flex-start}
+  .masthead .gpma-account-menu summary span{max-width:220px;min-width:0}
+  .masthead .gpma-account-menu summary svg{flex:none}
+  .masthead .header-search-actions .search{min-width:200px;flex-shrink:1}
+}
+
+/* Account menu alignment; science fields align to the full content and attachment edges. */
+@media(min-width:1120px){
+  .masthead .gpma-account-menu .gpma-account-dropdown{width:100%;min-width:0;box-sizing:border-box}
+
+}
+.gpma-science-form .application-fields input[readonly]:focus{background:#f2f6f9;border-color:var(--site-line);box-shadow:none}
+.gpma-notice-bar{height:37px;flex:none;box-sizing:border-box}
+.gpma-notice-fixed{position:fixed;top:0;left:0;right:0;z-index:1000;background:#eef6fc;color:var(--site-ink);border-bottom:1px solid var(--site-line)}
+.gpma-notice-fixed.is-important{background:#fff7e7;color:#805c15;border-color:#efdfbb}
+.gpma-notice-fixed.is-important a{color:#805c15}
+.gpma-notice-fixed.is-urgent{background:#fceceb;color:var(--site-urgent);border-color:#efd1cd}
+.gpma-notice-fixed.is-urgent a{color:var(--site-urgent)}
+.gpma-notice-fixed .shell>span{padding:2px 6px;border:1px solid currentColor;border-radius:3px;font-size:12px;line-height:16px}
+.gpma-result-toast{position:fixed;top:52px;left:50%;transform:translateX(-50%);z-index:13000;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);width:max-content;box-sizing:border-box;padding:12px 16px;background:var(--brand);color:white;border-radius:var(--site-radius);box-shadow:0 4px 14px #17324a26;font:400 14px/20px var(--site-font)}
+.gpma-result-toast>svg{flex:none}
+.gpma-result-toast button{display:grid;place-items:center;background:none;border:0;color:white;cursor:pointer;padding:2px}
+@media(max-width:767px){.gpma-notice-fixed .shell>a:nth-last-child(2){display:inline}.gpma-notice-fixed .shell>a:last-child{display:none}}
+.masthead .gpma-account-menu[open] summary.member-login-link{background:var(--site-hover);color:var(--brand);border-color:var(--brand);transform:none;box-shadow:none}
+.masthead .gpma-account-menu[open] summary.member-login-link :is(span,svg){color:var(--brand)}
+
+/* Multi-notice stack, explicit independently dismissible rows. */
+.gpma-notice-stack{position:fixed;top:0;left:0;right:0;z-index:1000;max-height:45vh;overflow:auto}
+.gpma-notice-stack .gpma-notice-fixed{position:relative;top:auto;height:37px;box-sizing:border-box}
+.gpma-notice-stack .shell{height:36px;min-height:36px}
+.gpma-notice-stack .shell button{display:inline-flex;align-items:center;gap:3px;color:inherit;white-space:nowrap;padding:4px}
+.gpma-notice-fixed.is-deadline{background:#fff6e7;color:#926616;border-color:#f1dbad}
+.gpma-notice-fixed.is-deadline a{color:inherit}
+.gpma-notice-fixed .gpma-more-notices:hover{text-decoration:underline}
+.gpma-result-toast{background:var(--accent);color:#fff;top:max(52px,calc(var(--gpma-notice-height,37px) + 15px))}
+body:has(.gpma-notice-stack) .gpma-result-toast{top:15px;z-index:13000}
+.gpma-form-fieldset{border:0;margin:0;padding:0;min-width:0}
+.gpma-form-fieldset:disabled input:not([type=checkbox]),.gpma-form-fieldset:disabled textarea{background:#f3f7fa}
+.gpma-detail-main,.gpma-profile-main{background:white;padding:26px 20px 42px;min-height:420px;box-sizing:border-box}
+.gpma-detail-layout{max-width:960px;margin:auto;display:grid;grid-template-columns:minmax(0,1.86fr) minmax(250px,1fr);gap:16px;align-items:start}
+.gpma-detail-card,.gpma-detail-progress,.gpma-profile-card{border:1px solid var(--site-line);border-radius:6px;padding:24px 26px;box-sizing:border-box;background:white;color:var(--site-ink)}
+.gpma-detail-card header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.gpma-detail-card h1,.gpma-profile-card h1,.gpma-detail-progress h2{margin:0;font-size:20px;color:var(--site-ink);font-weight:600}
+.gpma-detail-card h1 .member-status{font-size:12px;vertical-align:middle;margin-left:6px;border:1px solid #b7d0e4;background:#edf6fc;color:var(--brand)}
+.gpma-detail-card header a{min-height:36px;padding:6px 12px;font-size:13px}
+.gpma-detail-meta{font-size:12px;color:var(--site-muted);margin:12px 0 20px;overflow-wrap:anywhere}
+.gpma-detail-card h2{font-size:14px;margin:18px 0 16px;padding-top:16px;border-top:1px solid var(--site-line);color:var(--brand);display:flex;align-items:center;gap:8px}
+.gpma-detail-card h2 span{display:grid;place-items:center;background:#eef6fc;border-radius:50%;width:19px;height:19px;font-size:12px}
+.gpma-detail-fields,.gpma-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 14px}
+.gpma-detail-fields label{font-size:12px;color:var(--site-muted);display:grid;gap:5px;min-width:0}
+.gpma-detail-fields label div{background:#f5f7fa;color:#52687b;border:1px solid var(--site-line);padding:8px 10px;min-height:18px;border-radius:3px;overflow-wrap:anywhere;white-space:pre-wrap}
+.gpma-detail-fields .wide,.gpma-profile-grid .wide{grid-column:1/-1}
+.gpma-detail-files{display:grid;gap:7px}
+.gpma-detail-files>div{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:#f8fafc;border:1px dashed var(--site-line);border-radius:4px;padding:8px 10px;font-size:12px}
+.gpma-detail-files>div>span{overflow-wrap:anywhere;min-width:0}
+.gpma-detail-files small{color:var(--site-muted)}
+.gpma-detail-files button{margin-left:auto;min-height:25px;padding:0 4px;color:var(--brand)}
+.gpma-detail-bottom{padding-top:16px;margin-top:12px;border-top:1px solid var(--site-line)}
+.gpma-detail-progress>p{font-size:13px;color:var(--site-muted);margin:9px 0 24px}
+.gpma-detail-progress ol{list-style:none;padding:0;margin:0 0 0 6px;border-left:1px solid var(--site-line)}
+.gpma-detail-progress li{position:relative;padding:0 0 22px 15px;font-size:14px}
+.gpma-detail-progress li::before{content:"";position:absolute;left:-6px;top:4px;width:11px;height:11px;border:2px solid #cad8e4;background:white;border-radius:50%;box-sizing:border-box}
+.gpma-detail-progress li.done::before{background:#2d9862;border-color:#2d9862}
+.gpma-detail-progress li.pending::before{background:#e6a33b;border-color:#e6a33b}
+.gpma-detail-progress small{display:block;color:var(--site-muted);font-size:12px;margin-top:7px}
+.gpma-detail-progress li p{background:var(--site-page);padding:9px 12px;font-size:13px;margin:9px 0 0}
+.gpma-profile-card{max-width:900px;margin:auto}
+.gpma-profile-intro,.gpma-notice-intro{font-size:13px;line-height:1.7;color:var(--site-muted);margin:10px 0 20px}
+.gpma-profile-form h2{border-left:3px solid var(--brand);padding-left:8px;font-size:15px;color:var(--brand);margin:24px 0 18px}
+.gpma-profile-grid label{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:13px;font-weight:500}
+.gpma-profile-grid label b{color:var(--site-danger);display:inline}
+.gpma-profile-grid label>svg{color:var(--site-muted)}
+.gpma-profile-grid input{box-sizing:border-box;width:100%;height:36px;border:1px solid var(--site-line);border-radius:3px;padding:0 10px;color:var(--site-ink);font:inherit}
+.gpma-profile-grid input[readonly]{background:#f3f6f8;color:var(--site-muted);cursor:default}
+.gpma-profile-grid input:focus{outline:none;border-color:var(--brand)}
+.gpma-profile-grid .gpma-select{height:36px;min-height:36px}
+.gpma-profile-grid small,.gpma-profile-form>small,.gpma-profile-save small{font-size:12px;color:var(--site-muted);font-weight:400}
+.gpma-profile-action{width:100%;margin:12px 0 5px;min-height:36px;display:flex;align-items:center;justify-content:center;font-size:13px;padding:6px 12px}
+.gpma-region-selects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.gpma-industry-options{display:flex;gap:6px;flex-wrap:wrap}
+.gpma-industry-options button{border:1px solid var(--site-line);border-radius:18px;padding:6px 12px;color:var(--site-ink);background:white;cursor:pointer}
+.gpma-industry-options button[aria-pressed=true]{color:white;background:var(--brand);border-color:var(--brand)}
+.gpma-profile-switch{height:24px;width:44px;border:0;border-radius:15px;background:#bfcbd5;padding:3px;display:flex;align-items:center;cursor:pointer}
+.gpma-profile-switch[aria-checked=true]{background:var(--brand);justify-content:flex-end}
+.gpma-profile-switch span{width:18px;height:18px;border-radius:50%;background:white}
+.gpma-profile-material{display:flex;align-items:center;gap:7px;padding:12px;background:var(--site-page);color:var(--brand);border:1px solid var(--site-line);border-radius:4px;font-size:13px;line-height:1.7;margin-top:18px}
+.gpma-profile-save{display:flex;gap:12px;align-items:center;border-top:1px solid var(--site-line);margin-top:20px;padding-top:16px}
+.gpma-notice-label.is-urgent,.gpma-unread{color:#ae423a;background:#fff0ee;border:1px solid #ffd9d4;padding:2px 5px;border-radius:3px}
+.gpma-notice-label.is-deadline{color:#a57421;background:#fff7e7;border-color:#f4dfb8}
+.gpma-notice-state{color:#298a63;background:#edf9f2;border:1px solid #c6ecd8;border-radius:3px;padding:2px 5px}
+.gpma-message-meta{color:var(--site-muted);font-size:12px;margin-top:7px}
+.gpma-award-news{padding:12px 0}
+@media(max-width:767px){.gpma-detail-layout{grid-template-columns:1fr}.gpma-profile-grid,.gpma-detail-fields{grid-template-columns:1fr}.gpma-profile-card,.gpma-detail-card,.gpma-detail-progress,.gpma-message-main .gpma-notice-page{padding:18px}.gpma-notice-stack .gpma-all-notices{display:none!important}.gpma-notice-stack .shell>a:first-of-type{display:inline!important}.gpma-notice-stack .shell>svg{display:none}.gpma-notice-stack .shell>span{display:inline;font-size:10px}.gpma-notice-stack .shell{gap:5px}}
+.gpma-profile-label{display:flex;align-items:center;gap:5px;line-height:20px}
+.gpma-profile-label svg{color:var(--site-muted)}
+body:has(.gpma-notice-stack) .gpma-result-toast{top:52px}
+body:has(.gpma-notice-stack>.gpma-notice-fixed:nth-child(2)) .gpma-result-toast{top:89px}
+body:has(.gpma-notice-stack>.gpma-notice-fixed:nth-child(3)) .gpma-result-toast{top:126px}
+.gpma-notice-stack .gpma-notice-fixed.is-important{background:#fff7e7}
+/* Compact notice, adapted from the approved GPMA popup HTML. */
+.site-announcement.gpma-text-notice{--notice-edge:24px;width:392px;height:auto;max-height:calc(100dvh - 48px);border:1px solid #cfe0ef;border-radius:4px;box-shadow:0 8px 24px #0b315722}
+.gpma-text-notice .site-announcement-header{height:36px;padding:0 12px 0 14px;background:var(--brand);gap:10px}
+.gpma-text-notice .site-announcement-header>div{gap:7px;font-size:13.5px;letter-spacing:.02em;font-weight:600}
+.gpma-text-notice .site-announcement-header>button:not(.notice-mobile-toggle){height:28px;width:24px;color:#ffffffcc}
+.gpma-text-notice .site-announcement-header>button:not(.notice-mobile-toggle):hover{background:transparent;color:white}
+.gpma-text-notice .site-announcement-dot{width:7px;height:7px;background:#7fd0ff;box-shadow:0 0 0 2.5px #ffffff24;animation:none}
+.gpma-text-notice .site-announcement-content{flex:0 1 auto;min-height:0;padding:12px 16px 10px}
+.gpma-text-notice h2{margin:0 0 5px;color:var(--site-ink);font-size:14.5px;line-height:1.4;font-weight:700;overflow-wrap:anywhere}
+.gpma-text-notice .site-announcement-body{margin:0 0 9px;color:#485d70;font-size:13px;line-height:1.55}
+.gpma-popup-urgent-tag{display:inline-flex;align-items:center;gap:5px;margin-bottom:5px;padding:1px 7px;border-radius:2px;background:#fff4f3;color:#c53535;border:1px solid #f3cbc7;font-size:11.5px;font-weight:600;line-height:1.4}
+.gpma-popup-urgent-tag>span{width:5px;height:5px;border-radius:50%;background:#d93838;flex:none}
+.gpma-popup-time{padding:6px 10px;border-radius:2px;font-size:12.5px;font-weight:600;line-height:1.4}
+.gpma-popup-time.is-red{background:#fff4f3;border-left:3px solid #d93838;color:#a62626}
+.gpma-popup-time.is-brand{background:#e9f4fd;border-left:3px solid var(--brand);color:var(--brand)}
+.gpma-notice-dismiss-hint{display:flex;align-items:flex-start;gap:5px;margin-top:8px;font-size:11.5px;line-height:1.35;color:#6d7f8f}
+.gpma-notice-dismiss-hint svg{flex:none;margin-top:1px}
+.gpma-notice-footer{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:9px 16px;border-top:1px solid #e8f1f8;background:#f8fbfe;flex:none}
+.gpma-text-notice .gpma-notice-actions{flex:none;flex-wrap:nowrap;gap:8px;margin:0}
+.gpma-text-notice .gpma-notice-actions :is(a,button){display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:30px;min-height:30px;padding:0 13px;border-radius:3px;font-family:var(--site-font);font-size:12.5px;font-weight:500;line-height:1;white-space:nowrap}
+.gpma-text-notice .gpma-notice-actions .member-secondary{border-color:#b8d2ea;color:var(--brand);background:#fff}
+.gpma-text-notice .gpma-notice-actions .member-secondary:hover{background:#e9f4fd;border-color:var(--brand)}
+.gpma-text-notice .gpma-notice-actions .member-primary{padding-inline:15px;background:var(--brand);border-color:var(--brand);color:#fff}
+.gpma-text-notice .gpma-notice-actions .member-primary:hover{background:#1d5d96;border-color:#1d5d96}
+/* Shared compact toast. Keep it below stacked sticky alerts to avoid obscuring them. */
+.gpma-notice-read-toast,.gpma-result-toast{position:fixed;top:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;z-index:15000;background:var(--accent,#28a7f2);color:white;padding:8px 16px;border-radius:3px;box-shadow:0 6px 18px #0b31572e;font:400 13px/1.55 var(--site-font);text-align:center;animation:gpma-toast-enter .2s ease both}
+.gpma-result-toast{gap:8px}
+.gpma-result-toast>svg{display:none}
+.gpma-result-toast button{padding:0}
+@keyframes gpma-toast-enter{from{opacity:0;transform:translate(-50%,-12px)}to{opacity:1;transform:translate(-50%,0)}}
+body:has(.gpma-notice-stack) :is(.gpma-notice-read-toast,.gpma-result-toast){top:52px}
+body:has(.gpma-notice-stack>.gpma-notice-fixed:nth-child(2)) :is(.gpma-notice-read-toast,.gpma-result-toast){top:89px}
+body:has(.gpma-notice-stack>.gpma-notice-fixed:nth-child(3)) :is(.gpma-notice-read-toast,.gpma-result-toast){top:126px}
+body:not(:has(.gpma-notice-stack)) :is(.gpma-notice-read-toast,.gpma-result-toast){top:20px}
+.gpma-application-message-heading{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--site-ink)}
+.gpma-application-message-heading a{font-size:12px}
+@media(prefers-reduced-motion:reduce){.gpma-notice-read-toast,.gpma-result-toast{animation:none}}
+@media(max-width:1119px){
+ .site-announcement.gpma-text-notice{--notice-edge:12px;width:min(392px,calc(100% - 24px));height:38px;max-height:60dvh}
+ .gpma-text-notice .site-announcement-header{min-height:36px;height:36px}
+ .gpma-text-notice .site-announcement-header>.notice-mobile-toggle{height:36px;font-size:13.5px;color:#fff}
+ .site-announcement.gpma-text-notice.mobile-notice-expanded{height:auto;max-height:60dvh}
+ .gpma-text-notice:not(.mobile-notice-expanded) .gpma-notice-footer{display:none}
+ .gpma-text-notice .gpma-notice-footer{padding:9px 16px}
+}
+
+/* Award columns and articles follow the common official-site layout. */
+.gpma-science-form .application-fields input[readonly]:disabled{opacity:1;pointer-events:none;cursor:default;color:var(--site-text,#17324a);-webkit-text-fill-color:var(--site-text,#17324a);background:#f2f6f9;border-color:var(--site-line);box-shadow:none}
+.gpma-application-success{display:flex;align-items:flex-start;gap:12px;padding:14px 17px;margin:18px 0;background:#eaf5fc;border:0;color:var(--brand)}
+.gpma-application-success a{color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.gpma-application-success a:hover{color:var(--accent)}
+.gpma-application-success svg{flex:none}.gpma-application-success strong{font-size:16px}.gpma-application-success p{margin:5px 0 0;font-size:14px;line-height:1.6}
+.gpma-award-article-heading{text-align:center;padding:20px 12px;border-bottom:1px solid #edf0f2}
+.gpma-award-article-heading h1{color:#173b55;font-size:22px;line-height:1.6;margin:0 0 12px;font-weight:700}
+.gpma-award-article-heading p{color:#999;font-size:14px;margin:0}
+.gpma-award-article-body{min-height:350px;padding:16px 10px 0;color:#333;font-size:16px;line-height:1.9}
+.gpma-award-article-body p{margin:12px 0 17px}
+.gpma-award-adjacent button{max-width:48%;text-align:left;line-height:1.5}.gpma-award-adjacent button span{flex:none}
+.gpma-award-related,.gpma-award-comments{padding-top:18px;margin-top:22px}
+.gpma-award-related{border-top:1px solid #edf0f2}
+.gpma-award-related h2,.gpma-award-comments h2{font-size:17px;color:#173b55;margin:0 0 14px;font-weight:600}
+.gpma-comment-header{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:14px;color:#647784;font-size:13px}
+.gpma-award-comments .gpma-comment-header h2{margin:0}
+.gpma-comment-audit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline-start: auto;
+  padding: 4px 8px;
+  border-radius: 3px;
+  background: #eaf4fb;
+  color: #174e7a;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.gpma-comment-audit svg { flex: none; }
+.gpma-comment-editor{border:1px solid var(--site-line,#d6e1e8);padding:10px 12px 8px;background:#fff;border-radius:2px}
+.gpma-comment-editor:focus-within,.gpma-award-comment-actions input:focus{border-color:var(--brand)}
+.gpma-comment-editor textarea{display:block;width:100%;min-height:76px;border:0;outline:0;background:transparent;resize:vertical;font:inherit;color:#17324a}
+.gpma-comment-count{display:block;text-align:right;font-size:12px;color:#647784}
+.gpma-comment-count[data-limit=true]{color:#825815}
+.gpma-award-comment-actions,.gpma-comment-collapsed{display:flex;gap:8px 14px;align-items:center;margin-top:10px}
+.gpma-award-comment-actions{flex-wrap:wrap;justify-content:space-between}
+.gpma-award-comment-actions label{display:flex;align-items:center;gap:8px;max-width:100%;font-size:13px;white-space:nowrap}
+.gpma-award-comment-actions input,.gpma-comment-trigger{font:inherit;color:#17324a;border:1px solid var(--site-line,#d6e1e8);border-radius:2px;padding:7px 10px;background:#fff}
+.application-content .gpma-award-comment-actions label input{--site-field-min-height:36px;box-sizing:border-box;height:36px;min-width:0;width:230px;padding:0 10px}
+.gpma-comment-buttons{display:flex;gap:8px;margin-inline-start:auto}
+.gpma-comment-buttons button,.gpma-comment-collapsed .member-primary{width:auto;white-space:nowrap}
+.gpma-comment-buttons :is(.member-primary,.member-secondary){height:36px;min-height:36px;padding-block:0}
+.gpma-comment-trigger{flex:1;min-width:0;text-align:left;color:#647784}
+.gpma-comment-list{padding:0;margin:18px 0 0;list-style:none}
+.gpma-comment-list li{border-top:1px solid #edf0f2;padding:12px 0}
+.gpma-comment-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gpma-comment-meta time{margin-inline-start:auto;color:#647784;font-size:12px}
+.gpma-comment-avatar,.gpma-comment-status{padding:3px 6px;font-size:12px}
+.gpma-comment-avatar{background:#eff6fb;color:var(--brand)}
+.gpma-comment-status{background:#fff3dc;color:#80520e}
+.gpma-comment-avatar{border-radius:50%;min-width:24px;text-align:center}
+.gpma-comment-list p{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.gpma-award-comment-feedback{font-size:14px;color:var(--brand);margin:10px 0 0}
+@media(max-width:640px){.gpma-award-article-heading h1{font-size:19px}.gpma-award-article-body{min-height:0}.gpma-award-adjacent{gap:10px}.gpma-award-adjacent button{white-space:normal}}
+
+/* Application record: use the common public sidebar and one flat content panel. */
+.gpma-detail-page-content{min-width:0;min-height:500px;padding-block:22px 30px;color:var(--site-ink)}
+.gpma-record-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--site-line)}
+.gpma-record-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.gpma-record-title h1{font-size:20px;line-height:1.5;color:var(--brand);margin:0;font-weight:600}
+.gpma-record-title .member-status{font-size:12px;border:1px solid #b7d0e4;background:#edf6fc;color:var(--brand);padding:2px 8px}
+.gpma-record-title .member-status.is-withdrawn{background:#f3f5f7;color:#66727d;border-color:#dbe2e8}
+.gpma-record-meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--site-muted);margin-top:9px;overflow-wrap:anywhere}
+.gpma-record-meta strong{font-weight:400;color:var(--site-ink)}
+.gpma-record-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gpma-record-actions a,.gpma-record-actions button{display:inline-flex;align-items:center;gap:6px;justify-content:center;white-space:nowrap;min-height:36px;padding:6px 12px;font-size:13px}
+.gpma-record-actions .gpma-withdraw-btn{color:var(--site-danger);border-color:#d9b9b6;background:#fff}
+.gpma-record-actions .gpma-withdraw-btn:hover{background:var(--site-danger-bg);border-color:var(--site-danger)}
+.gpma-record-progress{margin-top:20px;background:#f4f9fd;border:1px solid var(--site-line);padding:18px 20px 22px;border-radius:var(--site-radius)}
+.gpma-record-progress h2,.gpma-record-section h2{font-size:16px;color:var(--brand);margin:0;font-weight:600}
+.gpma-record-progress ol{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+.gpma-record-progress li{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 8px;font-size:14px}
+.gpma-record-progress li:not(:last-child)::after{content:"";position:absolute;top:16px;height:1px;background:#cddce8;width:calc(100% - 32px);left:calc(50% + 16px)}
+.gpma-record-progress li.done::after{background:var(--brand)}
+.gpma-record-step{display:grid;place-items:center;width:32px;height:32px;box-sizing:border-box;border:1px solid #c5d3df;background:white;border-radius:50%;color:var(--site-muted);font-weight:600;z-index:1}
+.gpma-record-progress li.done .gpma-record-step,.gpma-record-progress li.current .gpma-record-step{background:var(--brand);color:#fff;border-color:var(--brand)}
+.gpma-record-progress li.current strong{color:var(--brand)}
+.gpma-record-progress li.stopped .gpma-record-step{background:#f6e7e5;color:var(--site-danger);border-color:#e5bcb7}
+.gpma-record-progress li.waiting{color:var(--site-muted)}
+.gpma-record-progress small{font-size:12px;color:var(--site-muted);line-height:1.6;overflow-wrap:anywhere}
+.gpma-record-section{padding-top:20px;margin-top:20px;border-top:1px solid var(--site-line)}
+.gpma-record-section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.gpma-record-section-head span{font-size:13px;color:var(--site-muted)}
+.gpma-record-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:16px 0 0}
+.gpma-record-fields>div{display:grid;gap:6px;min-width:0}
+.gpma-record-fields>div.wide{grid-column:1/-1}
+.gpma-record-fields dt{font-size:13px;color:var(--site-muted)}
+.gpma-record-fields dd{margin:0;padding:10px 12px;min-height:41px;box-sizing:border-box;font-size:14px;line-height:1.6;color:var(--site-ink);background:#f5f7fa;border:1px solid var(--site-line);border-radius:var(--site-radius);overflow-wrap:anywhere;white-space:pre-wrap}
+.gpma-record-file-name{flex:1;overflow-wrap:anywhere}.gpma-record-file-status{color:var(--brand);background:#edf6fc;padding:2px 7px;border-radius:3px;white-space:nowrap}
+.gpma-detail-page-content .gpma-detail-files>div{font-size:13px;padding:11px 12px;gap:10px}
+.gpma-detail-dialog{padding:0;max-width:calc(100% - 24px);max-height:90vh;overflow:auto}
+.gpma-detail-dialog::backdrop{background:#132c4380}
+.gpma-detail-dialog.wide{width:min(760px,calc(100% - 32px))}
+.gpma-detail-dialog .award-login-dialog-header>div{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gpma-attachment-image{display:block;max-width:100%;max-height:60vh;object-fit:contain;margin:0 auto 18px}
+.gpma-attachment-frame{width:100%;height:56vh;border:1px solid var(--site-line);margin-bottom:18px}
+.gpma-attachment-fallback{display:flex;flex-direction:column;align-items:center;gap:10px;padding:34px 10px;color:var(--site-muted);overflow-wrap:anywhere;text-align:center}
+.gpma-attachment-fallback strong{color:var(--site-ink)}
+@media(max-width:767px){.gpma-detail-page-content{padding-block:18px}.gpma-record-fields{grid-template-columns:1fr}.gpma-record-progress{padding:14px 8px}.gpma-record-progress li{font-size:12px;padding:0 4px}.gpma-record-progress small{font-size:11px}.gpma-record-actions{width:100%}}
+
+/* Keep the original member-application layout; only restore essential copy. */
+.gpma-catalog-intro{font-size:14px;color:var(--site-muted)}
+.gpma-catalog-signed{font-size:14px;line-height:1.8;color:var(--site-ink);overflow-wrap:anywhere}
+.gpma-catalog-signed strong{color:var(--brand);font-weight:600}
+.gpma-signed-email{color:var(--site-muted)}
+.gpma-submission-note a{color:var(--brand)}
+.gpma-login-card .gpma-login-tip{margin-top:20px}
+.gpma-detail-page-content .gpma-record-section{border-top:0;padding-top:0;margin-top:24px}
+.gpma-record-channel{font-size:12px;color:var(--brand);line-height:1.6}
+.gpma-record-file-name{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gpma-template-origin{display:inline-block;flex:none;font-size:12px;color:#926b26;background:#fff7e4;border:1px solid #ebd8a8;border-radius:3px;padding:1px 6px;white-space:nowrap}
+.gpma-science-form .gpma-template-check{display:inline-flex!important;align-items:center;gap:5px;margin-left:8px;font-size:12px;color:var(--site-muted);white-space:nowrap}
+.gpma-template-check input{margin:0;min-height:0;accent-color:var(--brand)}
+
+/* Message center: same breadcrumb/sidebar shell as the member application pages. */
+.news-page-main.gpma-message-main{background:var(--site-page,#f4f9fd);padding:24px 0 64px;min-height:625px}
+.gpma-message-page-head{padding-bottom:16px}
+.gpma-message-page-head h1,.gpma-message-detail-head h1{margin:0;color:var(--brand);font-size:22px;line-height:1.35;font-weight:700}
+.gpma-message-page-head p{margin:5px 0 0;color:var(--site-muted);font-size:13.5px}
+.gpma-message-main .gpma-message-tabs{gap:24px;border-color:#ebf2f8;margin-bottom:20px}
+.gpma-message-main .gpma-message-tabs button{padding:10px 2px 12px;color:var(--site-muted);gap:7px;font-size:14.5px;font-weight:500}
+.gpma-message-main .gpma-message-tabs button[aria-pressed=true]{font-weight:600;color:var(--brand)}
+.gpma-message-tabs button span{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:18px;padding:0 6px;border-radius:999px;background:#eef4fa;color:var(--site-muted);font-size:12px;font-weight:600}
+.gpma-message-tabs button[aria-pressed=true] span{color:var(--brand);background:#e9f4fd}
+.gpma-message-main .gpma-message-list{display:grid;gap:12px;margin:0}
+.gpma-message-main .gpma-message-list li{border:0;background:none;padding:0;border-radius:0;min-width:0}
+.gpma-message-main .gpma-message-list li>a.gpma-message-card{display:block;margin:0;padding:18px 22px;border:1px solid #e4eef7;background:#fff;border-radius:4px;font-weight:400;text-decoration:none;transition:background .16s,border-color .16s,box-shadow .16s,transform .16s}
+.gpma-message-main .gpma-message-list li>a.gpma-message-card:hover{border-color:#96c1e8;background:#f8fbff;box-shadow:0 5px 16px #0b315712;transform:translateY(-1px)}
+.gpma-message-card-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:6px}
+.gpma-message-title-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0}
+.gpma-message-title-row strong{font-size:15.5px;line-height:1.45;color:var(--site-ink);font-weight:700}
+.gpma-message-card.is-read .gpma-message-title-row strong{color:#485d70;font-weight:600}
+.gpma-message-card:hover .gpma-message-title-row strong{color:var(--brand)}
+.gpma-message-main .gpma-message-card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.gpma-message-main .gpma-message-list li>a.gpma-message-card{transition:none}.gpma-message-main .gpma-message-list li>a.gpma-message-card:hover{transform:none}}
+.gpma-message-main .gpma-notice-label{display:inline-flex;align-items:center;border:0;border-radius:2px;padding:1px 7px;font-size:12px;font-weight:600;background:#e9f4fd;line-height:1.45;white-space:nowrap}
+.gpma-message-main .gpma-notice-label.is-urgent{background:#fff4f3;color:#c53535}
+.gpma-message-main .gpma-notice-label.is-deadline{background:#fdf7ec;color:#9a5b13}
+.gpma-message-main .gpma-notice-label.gpma-message-subtag{background:#f4f9fd;color:#485d70;border:1px solid #dbe7f1}
+.gpma-message-countdown{font-size:13px;font-weight:700;color:var(--brand);white-space:nowrap;flex:none}
+.gpma-message-countdown.is-urgent{color:#c53535}.gpma-message-countdown.is-muted{font-weight:500;color:var(--site-muted)}
+.gpma-message-main .gpma-message-card p{color:#485d70;font-size:13.5px;line-height:1.65;margin:0 0 8px}
+.gpma-message-main .gpma-message-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:0;line-height:1.5}
+.gpma-message-meta>span+span:not(.gpma-message-display-status)::before{content:'·';display:inline-block;margin-right:10px;color:#c8d6e2}
+.gpma-message-display-status {
+  display: inline-flex;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: #eaf4fb;
+  color: #174e7a;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.gpma-message-read{font-weight:600;color:var(--accent);white-space:nowrap}.gpma-message-read.is-read{font-weight:400;color:#9aaab8}
+.gpma-message-empty{padding:48px 20px;text-align:center;color:var(--site-muted)}
+.gpma-message-main .gpma-notice-article{padding:0}
+.gpma-message-detail-head{padding-bottom:18px;margin-bottom:22px;border-bottom:1px solid #e7f0f7}
+.gpma-message-detail-head .gpma-message-title-row{margin-bottom:10px;gap:10px}
+.gpma-message-detail-head h1{font-size:21px}
+.gpma-message-detail-meta{display:flex;flex-wrap:wrap;gap:6px 12px;color:var(--site-muted);font-size:13px}
+.gpma-message-detail-meta span+span::before{content:'·';margin-right:12px;color:#c8d6e2}
+.gpma-message-main .gpma-notice-article .gpma-message-cover{width:100%;max-height:350px;aspect-ratio:16/9;object-fit:contain;background:#eef6fd;margin-bottom:24px;border-radius:4px}
+.gpma-message-body{font-size:14.5px;line-height:1.9;color:var(--site-ink);margin-bottom:18px}
+.gpma-message-body > p:last-child{margin-bottom:0}
+.gpma-message-detail-actions{padding-top:18px;border-top:1px solid #e7f0f7;display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:14px}
+.gpma-message-action-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.gpma-message-action-buttons :is(a,button){min-height:36px;padding:6px 16px;font-size:13.5px}
+.gpma-message-public-tip{display:flex;align-items:center;gap:6px;color:var(--site-muted);font-size:13px}
+.gpma-message-public-tip svg{color:var(--brand)}
+/* In-page final actions align with their form/section; header actions and dialog actions retain their context. */
+.member-page :is(.application-form-actions,.registration-actions,.gpma-profile-save,.member-account-actions,.award-guide-actions){justify-content:flex-start}
+@media(max-width:767px){.news-page-main.gpma-message-main{padding:16px 0 32px;min-height:0}.gpma-message-main .gpma-message-list li>a.gpma-message-card{padding:14px}.gpma-message-card-head{flex-wrap:wrap;gap:6px}.gpma-message-detail-head h1{font-size:19px}.gpma-message-detail-actions{align-items:flex-start;flex-direction:column}.gpma-message-action-buttons{width:100%}}
+
+/* My Applications content, inside the shared site panel. */
+.gpma-applications-panel > header.gpma-apps-card-header {
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e7f0f7;
+}
+.gpma-applications-panel .gpma-apps-title-group h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #266aa7;
+  line-height: 1.3;
+}
+.gpma-applications-panel .gpma-apps-title-group p {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: #6d7f8f;
+}
+.gpma-applications-panel .gpma-apps-new-btn {
+  height: 38px;
+  padding: 0 18px;
+  background: #266aa7;
+  color: #ffffff !important;
+  border: 1px solid #266aa7;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+.gpma-applications-panel .gpma-apps-new-btn:hover {
+  background: #1d5d96;
+  border-color: #1d5d96;
+  color: #ffffff !important;
+}
+.gpma-applications-panel .gpma-apps-table-wrap {
+  margin-top: 20px;
+  border: 1px solid #dbe7f1;
+  border-radius: 3px;
+  overflow-x: auto;
+}
+.gpma-applications-panel .gpma-apps-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+.gpma-applications-panel .gpma-apps-table thead th {
+  background: #f4f9fd;
+  color: #485d70;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid #dbe7f1;
+  white-space: nowrap;
+}
+.gpma-applications-panel .gpma-apps-table tbody td {
+  padding: 16px;
+  border-bottom: 1px solid #ebf2f8;
+  font-size: 14px;
+  color: #17324a;
+  vertical-align: middle;
+}
+.gpma-applications-panel .gpma-apps-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.gpma-applications-panel .gpma-apps-table tbody tr {
+  transition: background 0.14s ease;
+}
+.gpma-applications-panel .gpma-apps-table tbody tr:hover {
+  background: #f8fbfe;
+}
+.gpma-applications-panel .gpma-apps-table .col-code {
+  font-size: 13.5px;
+  color: #485d70;
+  font-variant-numeric: tabular-nums;
+}
+.gpma-applications-panel .gpma-apps-table .col-empty {
+  color: #9aaab8;
+}
+.gpma-applications-panel .gpma-apps-table .col-type {
+  font-weight: 600;
+  color: #17324a;
+}
+.gpma-applications-panel .gpma-apps-table .col-time {
+  font-variant-numeric: tabular-nums;
+  color: #485d70;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+.gpma-applications-panel .gpma-apps-table .col-node {
+  color: #485d70;
+  font-size: 13.5px;
+}
+.gpma-applications-panel .gpma-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 2px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+.gpma-applications-panel .gpma-status-badge .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.gpma-applications-panel .gpma-status-badge.is-reviewing {
+  background: #28a7f2;
+  color: #ffffff;
+}
+.gpma-applications-panel .gpma-status-badge.is-reviewing .dot {
+  background: #ffffff;
+}
+.gpma-applications-panel .gpma-status-badge.is-draft {
+  background: #f2f6fa;
+  color: #6d7f8f;
+  border: 1px solid #d4e0eb;
+  font-weight: 500;
+}
+.gpma-applications-panel .gpma-status-badge.is-draft .dot {
+  background: #8fa1b2;
+}
+.gpma-applications-panel .gpma-status-badge.is-done {
+  background: #e9f4fd;
+  color: #266aa7;
+  border: 1px solid #c3ddf3;
+}
+.gpma-applications-panel .gpma-status-badge.is-done .dot {
+  background: #266aa7;
+}
+.gpma-applications-panel .gpma-action-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  white-space: nowrap;
+}
+.gpma-applications-panel .gpma-action-link {
+  background: transparent;
+  border: 0;
+  padding: 2px 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #266aa7 !important;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.14s ease;
+}
+.gpma-applications-panel .gpma-action-link:hover {
+  color: #1d5d96 !important;
+  text-decoration: underline;
+}
+.gpma-applications-panel .gpma-action-link.is-danger {
+  color: #c53535 !important;
+}
+.gpma-applications-panel .gpma-action-link.is-danger:hover {
+  color: #a62828 !important;
+}
+.gpma-applications-panel .gpma-action-sep {
+  width: 1px;
+  height: 12px;
+  background: #dbe6f0;
+}
+.gpma-applications-panel .gpma-apps-table td.gpma-apps-empty {
+  padding: 44px 20px;
+  text-align: center;
+  color: #6d7f8f;
+  font-size: 14px;
+}
+.gpma-applications-panel .gpma-app-notice-bar {
+  margin-top: 20px;
+  padding: 12px 16px;
+  background: #f4f9fd;
+  border: 1px solid #dbe7f1;
+  color: #485d70;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.55;
+}
+.gpma-applications-panel .gpma-app-notice-bar svg {
+  flex-shrink: 0;
+}
+
+.gpma-applications-panel .gpma-app-notice-bar svg { color: var(--brand); }
+
+.gpma-withdraw-dialog { width: min(380px, calc(100% - 32px)); margin: auto; border: 0; border-radius: 4px; }
+.gpma-withdraw-dialog::backdrop { background: #1939558f; }
+.gpma-withdraw-dialog .award-login-dialog-header { min-height: 38px; padding: 0 16px; }
+.gpma-withdraw-dialog .award-login-dialog-content { padding: 16px 20px 0; font-size: 13px; line-height: 1.7; }
+.gpma-withdraw-message { display: flex; align-items: flex-start; gap: 8px; }
+.gpma-withdraw-message > svg { flex: none; margin-top: 2px; color: var(--site-urgent); }
+.gpma-withdraw-message > div { min-width: 0; }
+.gpma-withdraw-dialog p { margin: 0 0 8px; overflow-wrap: anywhere; }
+.gpma-withdraw-dialog p strong { color: var(--brand); }
+.gpma-withdraw-dialog .gpma-withdraw-hint { color: var(--site-muted); font-size: 12px; }
+.gpma-withdraw-dialog .award-login-dialog-actions { margin: 16px -20px 0; padding: 10px 20px; background: #f5f9fc; border-top: 1px solid var(--site-line); gap: 8px; }
+.gpma-withdraw-dialog .award-login-dialog-actions button { min-height: 36px; padding: 5px 15px; font-size: 13px; }
+
+.gpma-register-card .member-page-body.member-registration-body {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 26px auto 34px !important;
+  padding: 0 !important;
+}
+.gpma-register-card .member-auth-form.member-registration-form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+.gpma-register-card .gpma-reg-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.gpma-register-card .gpma-reg-subtitle {
+  margin: 0 0 2px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--site-muted, #5c738a);
+}
+.gpma-register-card .gpma-reg-full {
+  width: 100%;
+}
+.gpma-register-card .gpma-reg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 20px;
+  align-items: start;
+  width: 100%;
+}
+.gpma-register-card .member-auth-form label.gpma-reg-field {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  width: 100% !important;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--site-ink, #17324a);
+  font-weight: 400 !important;
+}
+.gpma-register-card .gpma-reg-label {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--site-ink, #17324a);
+  line-height: 20px;
+}
+.gpma-register-card .gpma-reg-label b {
+  color: #c53535;
+  font-weight: 400;
+}
+.gpma-register-card .gpma-reg-control {
+  display: block !important;
+  width: 100% !important;
+}
+.gpma-register-card .gpma-reg-control > input,
+.gpma-register-card .gpma-reg-control .password-input-control,
+.gpma-register-card .gpma-reg-control .password-input-control > input {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+.gpma-register-card .gpma-reg-control input {
+  height: 44px !important;
+  padding: 0 12px !important;
+  border: 1px solid var(--site-line, #dbe7f1) !important;
+  border-radius: var(--site-radius, 4px) !important;
+  background: #ffffff !important;
+  color: var(--site-ink, #17324a) !important;
+  font-size: 14px !important;
+  line-height: 42px !important;
+  font-weight: 400 !important;
+}
+.gpma-register-card .gpma-reg-control .password-input-control > input {
+  padding-right: 48px !important;
+}
+.gpma-register-card .gpma-reg-control input:focus {
+  --registration-focus-shadow: 0 0 0 2px rgba(38, 106, 167, 0.12);
+  outline: none !important;
+  border-color: var(--brand, #266aa7) !important;
+  box-shadow: var(--registration-focus-shadow) !important;
+}
+.gpma-register-card .gpma-reg-control input:is(:autofill, :-webkit-autofill) {
+  /* Chromium supplies its own autofill background; paint the field surface over it. */
+  box-shadow: inset 0 0 0 1000px var(--site-surface), var(--registration-focus-shadow, 0 0 transparent) !important;
+  -webkit-text-fill-color: var(--site-ink);
+  caret-color: var(--site-ink);
+}
+.gpma-register-card .gpma-reg-control input::placeholder {
+  color: #93a4b5;
+}
+.gpma-register-card .gpma-reg-hint {
+  display: block;
+  margin-top: -2px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #8496a8;
+  font-weight: 400;
+}
+.gpma-register-card .member-auth-form label.gpma-reg-agreement {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  margin: 2px 0 0 !important;
+  width: 100% !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  color: var(--site-muted, #5c738a) !important;
+  font-weight: 400 !important;
+  cursor: pointer;
+}
+.gpma-register-card .gpma-reg-agreement input[type="checkbox"] {
+  width: 15px !important;
+  height: 15px !important;
+  min-width: 15px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  accent-color: var(--brand, #266aa7);
+  flex: none !important;
+  cursor: pointer;
+}
+.gpma-register-card .gpma-reg-doc-link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--brand, #266aa7);
+  font-size: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+.gpma-register-card .gpma-reg-doc-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gpma-register-card .gpma-login-actions.gpma-reg-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 10px 14px !important;
+  margin-top: 4px !important;
+  width: 100% !important;
+}
+.gpma-register-card .gpma-reg-actions-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.gpma-register-card .gpma-reg-actions-left .gpma-login-register {
+  margin-left: 0;
+  font-size: 13px;
+  color: var(--site-muted, #5c738a);
+}
+.gpma-register-card .gpma-reg-submit {
+  width: auto !important;
+  min-width: 140px !important;
+  min-height: 36px !important;
+  height: 38px !important;
+  padding: 5px 18px !important;
+  border-radius: var(--site-radius, 4px) !important;
+  background: var(--brand, #266aa7) !important;
+  border: 1px solid var(--brand, #266aa7) !important;
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  cursor: pointer;
+}
+.gpma-register-card .gpma-reg-submit:hover {
+  background: #1d5d96 !important;
+  border-color: #1d5d96 !important;
+}
+.gpma-register-card .gpma-reg-login-link {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--brand, #266aa7);
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.gpma-register-card .gpma-reg-login-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gpma-register-card .gpma-reg-actions-note {
+  font-size: 12px;
+  color: var(--site-muted, #5c738a);
+}
+@media (max-width: 640px) {
+  .gpma-register-card .member-page-body.member-registration-body {
+    margin: 16px 0 20px !important;
+  }
+  .gpma-register-card .gpma-reg-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .gpma-register-card .gpma-login-actions.gpma-reg-actions {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+}
+
+.gpma-reg-field {
+  position: relative;
+}
+.gpma-register-card .gpma-reg-field:has([aria-invalid="true"]) input { border-color: var(--site-danger); }
+.gpma-withdraw-dialog .award-login-dialog-actions .member-primary { width: auto; }
+
+.gpma-prof-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px 18px;
+  border-bottom: 1px solid #e7f0f7;
+}
+.gpma-prof-header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #266aa7;
+  line-height: 1.3;
+}
+.gpma-prof-pwd-link {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #266aa7;
+  text-decoration: none;
+  padding: 6px 14px;
+  border: 1px solid #b8d2ea;
+  border-radius: 3px;
+  background: #ffffff;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.gpma-prof-pwd-link:hover {
+  background: #e9f4fd;
+  border-color: #266aa7;
+}
+.gpma-prof-body {
+  padding: 28px 0 36px;
+}
+.gpma-prof-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.gpma-prof-section-title {
+  margin: 12px 0 2px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #266aa7;
+  line-height: 1.4;
+}
+.gpma-prof-section-title:first-child {
+  margin-top: 0;
+}
+.gpma-prof-wide {
+  grid-column: 1 / -1;
+}
+.gpma-prof-form .gpma-reg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 20px;
+}
+.gpma-prof-form .gpma-reg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.gpma-prof-form .gpma-reg-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #17324a;
+  line-height: 1.4;
+}
+.gpma-prof-form .gpma-reg-label b {
+  color: #c53535;
+  font-weight: 500;
+}
+.gpma-prof-form .gpma-reg-control input,
+.gpma-prof-form .gpma-reg-control select,
+.gpma-prof-form .gpma-region-selects select {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #cbd8e4;
+  border-radius: 3px;
+  font-size: 14px;
+  color: #17324a;
+  background: #ffffff;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.gpma-prof-form .gpma-prof-fixed-value {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  box-sizing: border-box;
+  border: 1px solid #cbd8e4;
+  border-radius: 3px;
+  background: #f4f7fa;
+  color: #5b6e80;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.gpma-prof-form .gpma-reg-control input:is(:autofill, :-webkit-autofill) {
+  box-shadow: inset 0 0 0 1000px var(--site-surface);
+  -webkit-text-fill-color: var(--site-ink);
+  caret-color: var(--site-ink);
+}
+.gpma-prof-form .gpma-reg-control input:is(:autofill, :-webkit-autofill):focus {
+  box-shadow: inset 0 0 0 1000px var(--site-surface), 0 0 0 3px rgba(38, 106, 167, 0.12);
+}
+.gpma-prof-form .gpma-reg-control input:focus,
+.gpma-prof-form .gpma-reg-control select:focus,
+.gpma-prof-form .gpma-region-selects select:focus {
+  outline: 0;
+  border-color: #266aa7;
+  box-shadow: 0 0 0 3px rgba(38, 106, 167, 0.12);
+}
+.gpma-prof-form .gpma-region-selects {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.gpma-prof-form .gpma-industry-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gpma-prof-form .gpma-industry-options button {
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid #cbd8e4;
+  border-radius: 3px;
+  background: #ffffff;
+  color: #485d70;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.gpma-prof-form .gpma-industry-options button[aria-pressed="true"] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+  font-weight: 500;
+}
+.gpma-prof-switch-wrap {
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.gpma-prof-switch-text {
+  font-size: 13.5px;
+  color: #6d7f8f;
+}
+.gpma-prof-actions {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.gpma-prof-actions-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+}
+.gpma-prof-material-toggle {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-size: 13.5px;
+  color: #266aa7;
+  cursor: pointer;
+}
+.gpma-prof-material-toggle:hover {
+  text-decoration: underline;
+}
+.gpma-prof-last-mod {
+  font-size: 12.5px;
+  color: #8fa1b2;
+}
+.gpma-prof-material-box {
+  padding: 12px 16px;
+  background: #f8fbfe;
+  border: 1px solid #dbe7f1;
+  border-radius: 3px;
+  font-size: 13px;
+  color: #485d70;
+  line-height: 1.6;
+}
+.gpma-prof-material-box a {
+  margin-left: 8px;
+  color: #266aa7;
+  text-decoration: none;
+}
+.gpma-prof-material-box a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 640px) {
+  .gpma-prof-body { padding: 20px 0 28px; }
+  .gpma-prof-form .gpma-reg-grid { grid-template-columns: 1fr; }
+  .gpma-prof-form .gpma-region-selects { grid-template-columns: 1fr; }
+}
+
+
+/* === 会员资料底部说明条与保存操作栏 === */
+.gpma-prof-tip {
+  margin-top: 6px !important;
+  line-height: 1.65;
+}
+.gpma-prof-tip .gpma-prof-material-toggle {
+  display: inline !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin-left: 8px;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: #266aa7 !important;
+  background: transparent !important;
+  border: 0 !important;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.gpma-prof-tip .gpma-prof-material-toggle:hover {
+  text-decoration: underline;
+}
+.gpma-prof-save-bar {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.gpma-prof-save-btn {
+  width: auto !important;
+  min-width: 104px !important;
+  height: 40px !important;
+  padding: 0 28px !important;
+  background: #266aa7;
+  color: #ffffff;
+  border: 1px solid #266aa7;
+  border-radius: 3px;
+  font-size: 14.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.gpma-prof-save-btn:hover {
+  background: #1d5d96;
+  border-color: #1d5d96;
+}
+.gpma-prof-save-bar .gpma-prof-last-mod {
+  margin-left: 0 !important;
+  font-size: 13px !important;
+  color: #6d7f8f !important;
+  white-space: normal !important;
+  line-height: 1.5;
+}
+.gpma-profile-v2-card > header.gpma-prof-header { height: auto; padding: 8px 0 16px; }
+.gpma-profile-v2-card .gpma-prof-material-box[hidden] { display: none; }
+.gpma-prof-form .gpma-reg-field { min-width: 0; }
+.gpma-prof-form .gpma-region-selects .gpma-select { min-width: 0; }
+.gpma-prof-form .gpma-prof-switch-wrap { min-height: 42px; }
+@media (max-width: 767px) {
+  .gpma-profile-v2-card .gpma-prof-header { gap: 12px; flex-wrap: wrap; }
+}
+
+.gpma-comment-collapsed .member-primary { height: 36px; min-height: 36px; padding-block: 0; }
+.news-page-layout.gpma-guest-membership-layout { display: block; }
+.gpma-guest-membership > header { margin-bottom: 18px; }
+.gpma-guest-membership p { margin: 0 0 20px; line-height: 1.8; }
+.gpma-guest-membership-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.gpma-registration-receipt {
+  margin-bottom: 10px;
+  min-width: 0;
+  border-radius: var(--site-radius);
+  overflow: hidden;
+}
+.gpma-registration-receipt-head {
+  min-height: 42px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 8px 16px;
+  color: #fff;
+  background: var(--brand);
+}
+.gpma-registration-receipt-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 600;
+}
+.gpma-registration-receipt-head h2::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #7fd0ff;
+  box-shadow: 0 0 0 2px #ffffff26;
+}
+.gpma-registration-receipt-head > span {
+  padding: 3px 10px;
+  border-radius: 2px;
+  background: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+.gpma-registration-receipt table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  color: var(--site-ink);
+  font-size: 14px;
+}
+.gpma-registration-receipt :is(th, td) {
+  padding: 10px 14px;
+  border: 1px solid var(--site-line);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.gpma-registration-receipt tr:first-child > * { border-top: 0; }
+.gpma-registration-receipt th {
+  width: 84px;
+  background: var(--site-hover);
+  color: var(--site-muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+.gpma-registration-receipt td { background: var(--site-surface); font-weight: 600; }
+.gpma-receipt-code { font-family: Consolas, monospace; font-variant-numeric: tabular-nums; }
+.gpma-registration-receipt-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  padding: 12px 14px 10px;
+  border: 1px solid var(--site-line);
+  border-top: 0;
+  background: var(--site-hover);
+}
+.gpma-registration-receipt-footer p {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  color: var(--site-muted);
+  font-size: 13px;
+}
+.gpma-registration-receipt-footer p span {
+  flex: none;
+  width: 15px;
+  line-height: 15px;
+  border-radius: 50%;
+  background: var(--brand);
+  color: #fff;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+.gpma-registration-receipt-footer .member-primary { min-height: 30px; padding: 4px 14px; font-size: 13px; }
+@media (max-width: 640px) {
+  .gpma-registration-receipt :is(th, td) { padding: 8px 6px; }
+  .gpma-registration-receipt th { width: 3.2em; }
+}
+.gpma-registration-receipt dd { margin: 4px 0 0; font-size: 14px; overflow-wrap: anywhere; }
+.gpma-result-toast[data-error=true] { background: var(--site-danger, #a7342d); }
+.gpma-result-toast.gpma-login-error-notice[data-error=true] {
+  background: #fceceb;
+  color: var(--site-urgent);
+  border: 1px solid #efd1cd;
+}
+.gpma-login-error-notice button { color: inherit; }
+
+.gpma-message-main .gpma-notice-article .gpma-message-placeholder { display: block; height: clamp(135px, 20vw, 200px); aspect-ratio: auto; object-fit: cover; }
+
+.member-page-content .member-page-body.gpma-password-recovery-body { width: 100%; max-width: var(--site-auth-width); margin-inline: auto; }
+.gpma-password-recovery > p { margin: 0; }
+.gpma-password-recovery-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.gpma-password-recovery-actions > span { color: var(--site-muted); font-size: 13px; }
+.gpma-password-recovery > .gpma-login-tip { margin: 0; }
+.gpma-password-recovery > a { justify-self: start; font-size: 13px; }

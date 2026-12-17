@@ -1,0 +1,30 @@
+/* GPMA single-choice select: shared brand tokens, 10px left/right insets. */
+.gpma-select {
+  box-sizing:border-box; display:flex; align-items:center; justify-content:space-between;
+  gap:10px; width:100%; min-width:0; height:44px; padding:0 10px;
+  background:var(--site-surface,#fff); border:1px solid var(--site-line,#dbe7f1);
+  border-radius:var(--site-radius,3px); font:400 14px/20px var(--site-font,Arial,sans-serif);
+  color:var(--site-ink,#17324a); text-align:left; cursor:pointer;
+}
+.gpma-select-value{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:inherit;text-align:left;color:inherit;padding:0}
+.gpma-select-value.is-placeholder{color:var(--site-muted)}
+.gpma-select-caret{flex:none;width:14px;height:14px;color:var(--site-muted);transition:transform var(--site-motion,200ms),color var(--site-motion,200ms)}
+.gpma-select-leading{display:inline-flex;flex:none;align-items:center;color:var(--brand)}
+.gpma-select:not(:disabled):hover,.gpma-select[aria-expanded=true],.gpma-select:focus-visible{border-color:var(--brand);outline:none}
+.gpma-select[aria-expanded=true] .gpma-select-caret{transform:rotate(180deg);color:var(--brand)}
+.gpma-select:disabled{background:#f2f6f9;color:var(--site-muted);cursor:not-allowed}
+.gpma-select:disabled .gpma-select-caret{opacity:.55}
+.gpma-select[aria-invalid=true]{border-color:var(--site-danger)}
+.gpma-select-menu{position:fixed;z-index:12000;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;background:var(--site-surface,#fff);border:1px solid var(--site-line);border-radius:var(--site-radius);padding:4px 0;box-shadow:0 4px 14px rgba(38,106,167,.12);font:400 14px/20px var(--site-font);color:var(--site-ink);scrollbar-color:#b7cadd transparent;scrollbar-width:thin}
+.gpma-select-option{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:34px;padding:7px 10px;box-sizing:border-box;cursor:pointer;overflow-wrap:anywhere}
+.gpma-select-option.is-highlighted,.gpma-select-option:hover{background:var(--site-hover);color:var(--brand)}
+.gpma-select-option[aria-selected=true]{background:#e6f2fc;color:var(--brand);font-weight:600}
+.gpma-select-option[aria-disabled=true]{color:var(--site-muted);opacity:.55;cursor:not-allowed}
+.gpma-select-option svg{flex:none;color:var(--brand)}
+.application-content .gpma-select{min-height:44px}
+.gpma-download-sort .gpma-select{width:132px;height:36px;min-height:36px}
+.dl-year-select .gpma-select{height:42px;padding:0 10px;border-radius:var(--site-radius)}
+.registration-input .gpma-select{flex:1}
+.editor-field .gpma-select{height:36px;font-size:12px}
+@media(max-width:1119px){.member-auth-form .gpma-select,.application-content .gpma-select{font-size:16px}}
+@media(max-width:640px){.gpma-select-option{min-height:40px}.gpma-select-menu{font-size:16px}.dl-content .dl-year-select .gpma-select{font:400 16px/20px var(--site-font);padding:0 10px}.gpma-science-attachment .gpma-science-file-actions > :is(a,button){min-height:32px;height:32px}}

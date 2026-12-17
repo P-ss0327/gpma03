@@ -1,0 +1,42 @@
+[
+  {
+    "id": "maintenance",
+    "revision": "1",
+    "enabled": true,
+    "label": "紧急事项通知",
+    "title": "关于协会官网系统维护停服的通知",
+    "body": "10 月 23 日 22:00–24:00 官网及会员系统停机维护，期间无法提交申请与下载资料，请提前安排。",
+    "popupBody": "官网及会员系统将进行停机维护，期间无法提交申请与下载资料，请提前安排。",
+    "popupTimeLabel": "维护时间",
+    "popupTime": "10月23日 22:00–24:00",
+    "date": "2026-12-09",
+    "deadline": "2026-12-12 20:00",
+    "example": true,
+    "popup": true
+  },
+  {
+    "id": "gpma-important-notice-preview",
+    "revision": "6",
+    "enabled": true,
+    "label": "重要公告",
+    "title": "会员在线申请指引",
+    "body": "登录后可提交科技奖申请，并在「我的申请」查看进度。",
+    "linkText": "查看详情",
+    "linkUrl": "/?page=application-catalog",
+    "frequency": "session",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "science-deadline",
+    "revision": "1",
+    "enabled": true,
+    "label": "到期事项提醒",
+    "title": "2026年度广东省优秀项目经理（科技奖）申报即将截止",
+    "body": "申报系统将于截止日18:00关闭，请尽快提交材料。",
+    "date": "2026-11-20",
+    "deadline": "2026-12-18 18:00",
+    "example": true,
+    "popup": false,
+    "linkUrl": "/?page=application-catalog"
+  }
+]
