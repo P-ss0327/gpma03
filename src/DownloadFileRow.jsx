@@ -10,10 +10,12 @@ export function DownloadFileRow({ file, onPreview, onDownload }) {
     <div className="dl-file-copy">
       <h2 className="dl-file-title">
         {titleAction ? <button type="button" onClick={() => titleAction(file)}>{file.title}</button> : <span>{file.title}</span>}
+      </h2>
+      <div className="dl-file-badges">
         <span className="dl-category">{downloadCategoryLabel(downloadDisplayCategory(file))}</span>
         {file.year && <span className="dl-file-year">{file.year}</span>}
         {file.templateFor?.length ? <span className="dl-member-badge">申请模板</span> : file.access === 'member' && <span className="dl-member-badge">会员专享</span>}
-      </h2>
+      </div>
       {file.summary && <p className="dl-file-summary">{file.summary}</p>}
       <div className="dl-file-meta">
         {file.material && <span>所属材料：{file.material}</span>}

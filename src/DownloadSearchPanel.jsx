@@ -1,13 +1,16 @@
 import { SiteSelect } from './SiteSelect.jsx';
-import { MagnifyingGlass, X } from '@phosphor-icons/react';
+import { ArrowsLeftRight, MagnifyingGlass, X } from '@phosphor-icons/react';
 import { downloadYears, downloadCategoryLabel, downloadPageCategories } from './downloadFilters.js';
 
 export function DownloadSearchPanel({ filters, counts, onUpdate, onSearch }) {
   return <div className="dl-compact-toolbar">
-    <div className="dl-category-filters" role="group" aria-label="文件分类筛选">
-      {downloadPageCategories.map(category => <button className="dl-category-filter" type="button" key={category} aria-pressed={filters.category === category} onClick={() => onUpdate({ category })}>
-        {downloadCategoryLabel(category)} <span>{counts[category] || 0}</span>
-      </button>)}
+    <div className="dl-category-scroll">
+      <div className="dl-category-filters" role="group" aria-label="文件分类筛选，可左右滑动查看更多">
+        {downloadPageCategories.map(category => <button className="dl-category-filter" type="button" key={category} aria-pressed={filters.category === category} onClick={() => onUpdate({ category })}>
+          {downloadCategoryLabel(category)} <span>{counts[category] || 0}</span>
+        </button>)}
+      </div>
+      <div className="dl-swipe-hint" aria-hidden="true"><ArrowsLeftRight size={14}/><span>左右滑动查看更多分类</span></div>
     </div>
     <div className="dl-compact-controls">
       <div className="dl-search-box" role="search">

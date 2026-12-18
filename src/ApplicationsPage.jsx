@@ -413,23 +413,23 @@ export function App() {
       </> : <>
 
         <div className="gpma-apps-table-wrap">
-          <table className="gpma-apps-table" aria-label="申请记录">
-            <thead><tr>{['申请编号', '申请类型', '提交时间', '当前状态', '当前节点', '操作'].map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
-            <tbody>{visible.length ? visible.map(item => (
-              <tr key={item.id}>
-                <td className={item.number ? 'col-code' : 'col-empty'}>{item.number || '—'}</td>
-                <td className="col-type">{applicationTypes[item.type]?.title || item.type}</td>
-                <td className={item.submittedAt ? 'col-time' : 'col-empty'}>{dateText(item.submittedAt)}</td>
-                <td><span className={'gpma-status-badge ' + (item.status === 'submitted' ? 'is-reviewing' : item.status === 'draft' ? 'is-draft' : 'is-done')}><span className="dot" aria-hidden="true" />{applicationStatus(item)}</span></td>
-                <td className="col-node">{item.status === 'draft' ? '草稿' : item.status === 'withdrawn' ? '已结束' : '秘书处审核'}</td>
-                <td><div className="gpma-action-group">
+          <table className="gpma-apps-table" role="table" aria-label="申请记录">
+            <thead role="rowgroup"><tr role="row">{['申请编号', '申请类型', '提交时间', '当前状态', '当前节点', '操作'].map(label => <th key={label} scope="col" role="columnheader">{label}</th>)}</tr></thead>
+            <tbody role="rowgroup">{visible.length ? visible.map(item => (
+              <tr key={item.id} role="row">
+                <td role="cell" data-field="number" className={item.number ? 'col-code' : 'col-empty'}><span className="gpma-mobile-cell-label" aria-hidden="true">申请编号</span><span>{item.number || '—'}</span></td>
+                <td role="cell" data-field="type" className="col-type">{applicationTypes[item.type]?.title || item.type}</td>
+                <td role="cell" data-field="time" className={item.submittedAt ? 'col-time' : 'col-empty'}><span className="gpma-mobile-cell-label" aria-hidden="true">提交时间</span><span>{dateText(item.submittedAt)}</span></td>
+                <td role="cell" data-field="status"><span className={'gpma-status-badge ' + (item.status === 'submitted' ? 'is-reviewing' : item.status === 'draft' ? 'is-draft' : 'is-done')}><span className="dot" aria-hidden="true" />{applicationStatus(item)}</span></td>
+                <td role="cell" data-field="node" className="col-node"><span className="gpma-mobile-cell-label" aria-hidden="true">当前节点</span><span>{item.status === 'draft' ? '草稿' : item.status === 'withdrawn' ? '已结束' : '秘书处审核'}</span></td>
+                <td role="cell" data-field="actions"><div className="gpma-action-group">
                   {item.status === 'draft'
                     ? <a className="gpma-action-link" href={formUrl(item.type) + '&id=' + encodeURIComponent(item.id)}>继续填写</a>
                     : <a className="gpma-action-link" href={detailUrl(item.id)}>查看进度</a>}
                   {item.status === 'submitted' && <><span className="gpma-action-sep" aria-hidden="true" /><button type="button" className="gpma-action-link is-danger" onClick={() => withdraw(item)}>撤回</button></>}
                 </div></td>
               </tr>
-            )) : <tr><td className="gpma-apps-empty" colSpan={6}>暂无申请记录，可点击「新建申请」发起申报。</td></tr>}</tbody>
+            )) : <tr role="row"><td role="cell" className="gpma-apps-empty" colSpan={6}>暂无申请记录，可点击「新建申请」发起申报。</td></tr>}</tbody>
           </table>
         </div>
         {filtered.length > 6 && <SitePagination page={listPage} pageCount={pageCount} onChange={setListPage} label="提交记录分页" />}

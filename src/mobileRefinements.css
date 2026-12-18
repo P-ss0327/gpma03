@@ -1,0 +1,282 @@
+/* v82 mobile corrections. The desktop 1260px shell and homepage composition are unchanged. */
+.gpma-mobile-cell-label { display: none; }
+@media (max-width: 1119px) {
+  /* Legacy footer map used a desktop flex-basis, which became a fixed height in a column. */
+  .sections-root .site-footer .footer-main { height: auto; min-height: 0; gap: 16px !important; }
+  .sections-root .site-footer .footer-main > .footer-map,
+  .sections-root .site-footer .footer-main > .footer-copy { flex: 0 0 auto; min-height: 0; height: auto; }
+  .sections-root .site-footer .footer-map-links { grid-auto-rows: auto; }
+  .sections-root .site-footer .footer-map-links a { min-height: 36px; }
+  .sections-root .site-footer .footer-bottom .shell { min-height: 0; }
+  .sections-root .site-footer .footer-copy .span9 p { overflow-wrap: anywhere; }
+
+  /* Keep the application records and their actions visible without horizontal scrolling. */
+  .gpma-applications-panel .gpma-apps-table-wrap { border: 0; overflow: visible; margin-top: 16px; }
+  .gpma-applications-panel .gpma-apps-table { display: block; min-width: 0; width: 100%; }
+  .gpma-applications-panel .gpma-apps-table thead {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+  .gpma-applications-panel .gpma-apps-table tbody { display: grid; gap: 12px; }
+  .gpma-applications-panel .gpma-apps-table tbody tr {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+    gap: 8px 10px; padding: 14px; border: 1px solid var(--site-line);
+    border-radius: var(--site-radius); background: #fff; min-width: 0;
+  }
+  .gpma-applications-panel .gpma-apps-table tbody td {
+    display: flex; align-items: baseline; gap: 8px; padding: 0; border: 0;
+    min-width: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.5; font-size: 13px;
+  }
+  .gpma-applications-panel .gpma-apps-table [data-field="type"] {
+    grid-area: 1 / 1; font-size: 16px; align-self: center;
+  }
+  .gpma-applications-panel .gpma-apps-table [data-field="status"] { grid-area: 1 / 2; justify-content: flex-end; }
+  .gpma-applications-panel .gpma-apps-table :is([data-field="number"],[data-field="time"],[data-field="node"]) { grid-column: 1 / -1; }
+  .gpma-applications-panel .gpma-apps-table .gpma-mobile-cell-label {
+    display: inline-block; flex: 0 0 60px; color: var(--site-muted); font-weight: 400;
+  }
+  .gpma-applications-panel .gpma-apps-table td > span:not(.gpma-mobile-cell-label) { min-width: 0; }
+  .gpma-applications-panel .gpma-apps-table [data-field="actions"] {
+    grid-column: 1 / -1; display: flex; justify-content: flex-end; padding-top: 4px; border-top: 1px solid var(--site-line);
+  }
+  .gpma-applications-panel .gpma-action-link { min-height: 44px; display: inline-flex; align-items: center; padding-inline: 8px; }
+  .gpma-applications-panel .gpma-apps-table td.gpma-apps-empty {
+    grid-column: 1 / -1; display: block; width: 100%; padding: 24px 8px; white-space: normal; text-align: center;
+  }
+  .gpma-applications-panel .gpma-app-notice-bar { align-items: flex-start; margin-top: 14px; padding: 10px 12px; }
+  .gpma-applications-panel .gpma-app-notice-bar svg { margin-top: 2px; }
+
+  /* Compact download filters: search occupies its own row, both selectors share the next. */
+  .dl-content > header.dl-compact-heading { gap: 6px 10px; padding: 0 0 10px; margin-bottom: 0; }
+  .dl-compact-heading .dl-file-count { margin-inline-start: auto; }
+  .dl-compact-heading > span:not(.dl-file-count) { order: 2; flex-basis: 100%; font-size: 12px; }
+  .dl-content .dl-compact-toolbar { display: grid; gap: 10px; padding: 12px 0; }
+  .dl-content .dl-category-filters { display: grid; grid-template-columns: repeat(auto-fit,minmax(75px,1fr)); gap: 6px; }
+  .dl-content .dl-category-filter { min-height: 38px; width: 100%; padding: 4px 3px; font-size: 12px; }
+  .dl-content .dl-category-filter span { font-size: 11px; margin-inline-start: 1px; }
+  .dl-content .dl-compact-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; width: 100%; }
+  .dl-content .dl-compact-controls .dl-search-box { grid-column: 1 / -1; width: 100%; height: 44px; }
+  .dl-content .dl-compact-controls .dl-search-box input { font-size: 16px; }
+  .dl-content .dl-compact-controls .gpma-select { width: 100%; min-width: 0; height: 42px; }
+  .dl-content .dl-file-row { grid-template-columns: 28px minmax(0,1fr); gap: 4px 10px; padding: 12px 0 8px; min-height: 0; }
+  .dl-content .dl-file-icon { width: 28px; }
+  .dl-content .dl-file-icon svg { width: 26px; height: 26px; }
+  .dl-content .dl-file-copy h2 { font-size: 15px; line-height: 1.45; gap: 4px 6px; margin-bottom: 6px; }
+  .dl-content .dl-file-title > :first-child { flex-basis: 100%; min-width: 0; overflow-wrap: anywhere; }
+  .dl-content .dl-file-summary { font-size: 13px; line-height: 1.55; margin: 4px 0; }
+  .dl-content .dl-file-meta { gap: 3px 8px; line-height: 1.55; }
+  .dl-content .dl-file-meta > :is(span:first-child:not(:last-child), .dl-file-note) { overflow-wrap: anywhere; }
+  .dl-content .dl-file-note { flex-basis: 100%; }
+  .dl-content .dl-actions { grid-column: 2; justify-content: flex-end; gap: 16px; min-width: 0; }
+  .dl-content .dl-actions .dl-action { min-height: 44px; font-size: 13px; padding: 0 3px; }
+  .dl-content .dl-actions .dl-action svg { width: 16px; height: 16px; }
+
+  /* Notice cards: title first, category and countdown form one row beneath it. */
+  .gpma-message-main .gpma-message-list { gap: 10px; }
+  .gpma-message-main .gpma-message-list li > a.gpma-message-card { padding: 12px; }
+  .gpma-message-main .gpma-message-card-head { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 6px 8px; margin-bottom: 8px; }
+  .gpma-message-main .gpma-message-card-head .gpma-message-title-row { display: contents; }
+  .gpma-message-main .gpma-message-card-head .gpma-message-title-row strong { grid-column: 1 / -1; font-size: 15px; line-height: 1.5; }
+  .gpma-message-main .gpma-message-card-head .gpma-notice-label { justify-self: start; max-width: 100%; white-space: normal; }
+  .gpma-message-main .gpma-message-countdown { justify-self: end; font-size: 12px; }
+  .gpma-message-main .gpma-message-card p { margin-bottom: 8px; line-height: 1.55; }
+  .gpma-message-main .gpma-message-meta { gap: 4px 8px; }
+  .gpma-message-main .gpma-message-meta > span:last-child { flex-basis: 100%; overflow-wrap: anywhere; }
+  .gpma-message-main .gpma-message-meta > span + span::before { content: none; }
+  .gpma-message-main .gpma-message-title-row .gpma-notice-label { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+
+  /* Form feedback and membership save history remain readable without excessive vertical space. */
+  .application-content .gpma-application-success { margin: 12px 0 18px; padding: 12px; gap: 8px; }
+  .application-content .gpma-application-success > div { min-width: 0; }
+  .application-content .gpma-application-success p { font-size: 13px; margin-top: 4px; overflow-wrap: anywhere; }
+  .gpma-application-success + form .gpma-form-fieldset > .application-form-section:first-of-type { margin-top: 0; }
+  .gpma-science-form .application-form-section > h2 { gap: 4px 8px; margin-bottom: 12px; }
+  .gpma-science-form .gpma-science-profile-note { flex-basis: 100%; font-size: 12px; }
+  .gpma-profile-v2-card .gpma-prof-body { padding-bottom: 0; }
+  .gpma-prof-save-bar { display: grid; gap: 8px; align-items: start; }
+  .gpma-prof-save-bar .gpma-prof-save-btn { justify-self: start; min-height: 44px !important; }
+  .gpma-prof-save-bar .gpma-prof-last-mod { overflow-wrap: anywhere; font-size: 12px !important; }
+
+  /* Award article adjacent links and comments use a full-width composer and compact related list. */
+  .gpma-award-article .gpma-award-adjacent { display: grid; grid-template-columns: minmax(0,1fr); gap: 6px; min-height: 0; margin: 16px 0 0; padding: 8px 0 0; }
+  .gpma-award-article .gpma-award-adjacent button { max-width: 100%; min-height: 44px; padding: 4px 0; font-size: 13px; }
+  .gpma-award-article .gpma-award-adjacent button span { width: 26px; height: 26px; }
+  .gpma-award-related, .gpma-award-comments { margin-top: 16px; padding-top: 14px; }
+  .gpma-award-related h2 { margin-bottom: 6px; }
+  .gpma-award-related .dated-list-row { min-height: 64px; padding: 10px 0; gap: 8px; grid-template-columns: minmax(0,1fr) 56px; }
+  .gpma-award-related .dated-list-row h2 { font-size: 15px; line-height: 1.5; }
+  .gpma-award-related .dated-list-row time { min-height: 42px; }
+  .gpma-award-related .dated-list-row time b { font-size: 24px; }
+  .gpma-award-comments .gpma-comment-header { gap: 6px 10px; margin-bottom: 10px; }
+  .gpma-award-comments .gpma-comment-audit { margin-inline-start: 0; flex-basis: 100%; font-weight: 400; font-size: 12px; }
+  .gpma-award-comments .gpma-comment-editor { padding: 8px 10px 6px; }
+  .gpma-award-comments .gpma-comment-editor textarea { min-height: 88px; padding: 4px 0; font-size: 16px; line-height: 1.5; box-shadow: none; }
+  .gpma-award-comment-actions { display: grid; grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .gpma-award-comment-actions label { display: flex; width: 100%; min-width: 0; gap: 8px; }
+  .application-content .gpma-award-comment-actions label input { flex: 1; width: 0; height: 44px; --site-field-min-height: 44px; font-size: 16px; padding: 0 8px; }
+  .gpma-comment-buttons { width: 100%; justify-content: flex-end; }
+  .gpma-comment-buttons :is(.member-primary,.member-secondary) { min-height: 44px; }
+  .gpma-comment-list li { padding: 10px 0; }
+  .gpma-comment-meta { gap: 6px; }
+  .gpma-comment-meta strong { min-width: 0; overflow-wrap: anywhere; }
+  .gpma-comment-meta time { flex-basis: 100%; margin: 0; }
+  .gpma-comment-list p { font-size: 14px; line-height: 1.6; }
+}
+
+/* v83: purpose-built phone layouts. These rules intentionally do not affect the homepage or desktop shell. */
+@media (max-width: 767px) {
+  /* The no-sidebar pages use the viewport cleanly instead of preserving desktop gutters. */
+  .dl-root .news-page-main { padding-top: 12px; }
+  .dl-root .news-page-main > :is(.site-breadcrumb,.news-page-layout) { width: calc(100% - 28px); }
+  .dl-root .dl-content { padding: 16px 14px 20px; }
+
+  /* Downloads: compact heading, horizontally scrollable categories, then one search row. */
+  .dl-content > header.dl-compact-heading {
+    display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center;
+    gap: 4px 10px; padding: 0 0 12px; border-bottom: 1px solid var(--site-line);
+  }
+  .dl-compact-heading h1 { font-size: 21px; line-height: 1.35; }
+  .dl-compact-heading .dl-file-count { grid-column: 2; grid-row: 1; margin: 0; font-size: 12px; white-space: nowrap; }
+  .dl-compact-heading > span:not(.dl-file-count) { grid-column: 1 / -1; order: initial; flex-basis: auto; font-size: 12px; }
+  .dl-content .dl-compact-toolbar { display: grid; gap: 10px; padding: 12px 0; overflow: hidden; }
+  .dl-content .dl-category-scroll { display: grid; position: relative; gap: 5px; min-width: 0; }
+  .dl-content .dl-category-scroll::after {
+    content: ''; position: absolute; z-index: 2; top: 0; right: 0; width: 42px; height: 36px;
+    background: linear-gradient(90deg, transparent, #fff 80%); pointer-events: none;
+  }
+  .dl-content .dl-category-filters {
+    display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; width: 100%; padding: 0 30px 3px 0;
+    scrollbar-width: none; overscroll-behavior-inline: contain; scroll-snap-type: inline proximity;
+  }
+  .dl-content .dl-category-filters::-webkit-scrollbar { display: none; }
+  .dl-content .dl-category-filter {
+    flex: 0 0 auto; width: auto; min-height: 36px; padding: 5px 11px; border-radius: 3px;
+    font-size: 13px; scroll-snap-align: start;
+  }
+  .dl-content .dl-category-filter span { font-size: 11px; }
+  .dl-content .dl-swipe-hint {
+    display: inline-flex; align-items: center; justify-self: end; gap: 4px;
+    color: var(--site-muted); font-size: 11px; line-height: 1.4;
+  }
+  .dl-content .dl-swipe-hint svg { color: var(--brand); }
+  .dl-content .dl-compact-controls { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .dl-content .dl-compact-controls .dl-search-box { grid-column: 1 / -1; height: 42px; }
+  .dl-content .dl-compact-controls .gpma-select { height: 40px; min-height: 40px; font-size: 13px; }
+
+  /* Each file is now a compact information card with a dedicated action bar. */
+  .dl-content .dl-file-list { display: grid; gap: 10px; padding-top: 10px; }
+  .dl-content .dl-file-row {
+    display: grid; grid-template-columns: 42px minmax(0,1fr); gap: 0 10px;
+    padding: 14px 12px 0; border: 1px solid var(--site-line); border-radius: 4px;
+    background: #fff; overflow: hidden;
+  }
+  .dl-content .dl-file-row:hover { background: #fff; }
+  .dl-content .dl-file-icon {
+    grid-column: 1; grid-row: 1; width: 42px; height: 46px; gap: 0;
+    align-self: start; justify-content: flex-start; color: #2e9efb;
+  }
+  .dl-content .dl-file-icon svg { width: 30px; height: 30px; }
+  .dl-content .dl-file-icon small { display: block; max-width: 42px; font-size: 9px; line-height: 1.2; white-space: nowrap; word-break: keep-all; }
+  .dl-content .dl-file-copy { grid-column: 2; min-width: 0; padding-bottom: 12px; }
+  .dl-content .dl-file-copy h2 { margin: 0 0 6px; font-size: 16px; line-height: 1.45; font-weight: 700; }
+  .dl-content .dl-file-title > :first-child { display: block; width: 100%; overflow-wrap: anywhere; }
+  .dl-content .dl-file-badges { gap: 5px; margin-bottom: 8px; }
+  .dl-content .dl-file-badges > span { font-size: 11px; line-height: 1.5; }
+  .dl-content .dl-file-summary {
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    margin: 0 0 7px; font-size: 13px; line-height: 1.55;
+  }
+  .dl-content .dl-file-meta { display: flex; gap: 2px 8px; font-size: 11px; line-height: 1.5; }
+  .dl-content .dl-file-meta > span:first-child { flex-basis: 100%; }
+  .dl-content .dl-file-note { flex-basis: 100%; margin-top: 2px; }
+  .dl-content .dl-actions {
+    grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 0; min-width: 0; margin: 0 -12px; border-top: 1px solid var(--site-line); background: #fbfdff;
+  }
+  .dl-content .dl-actions .dl-action {
+    min-height: 44px; padding: 0 8px; gap: 5px; font-size: 13px; color: var(--brand);
+  }
+  .dl-content .dl-actions .dl-action + .dl-action { border-left: 1px solid var(--site-line); }
+  .dl-content .dl-actions .dl-action:only-child { grid-column: 1 / -1; }
+  .dl-content .dl-actions .dl-action:disabled { background: #f8fafc; }
+
+  /* Preview uses a bottom sheet: one close affordance, readable content, sticky actions. */
+  dialog.award-login-dialog.gpma-detail-dialog.dl-file-preview-dialog {
+    inset: auto 0 0; width: 100%; max-width: none; max-height: 84dvh; margin: 0;
+    border-radius: 14px 14px 0 0; overflow: hidden; animation: none;
+  }
+  .dl-file-preview-dialog .award-login-dialog-header {
+    height: 52px; padding: 0 8px 0 16px; background: #fff; border-bottom: 1px solid var(--site-line);
+  }
+  .dl-file-preview-dialog .award-login-dialog-header > div {
+    min-width: 0; color: var(--site-ink); font-size: 15px; text-overflow: ellipsis; white-space: nowrap; overflow: hidden;
+  }
+  .dl-file-preview-dialog .award-login-dialog-header > button { width: 44px; height: 44px; color: var(--brand); border-radius: 3px; }
+  .dl-file-preview-dialog .award-login-dialog-header > button,
+  .dl-file-preview-dialog .award-login-dialog-header > button:is(:hover,:focus,:focus-visible,:active) {
+    width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%;
+    background: transparent; color: #526d84; box-shadow: none; outline: none;
+  }
+  .dl-file-preview-dialog .award-login-dialog-header > button svg { width: 21px; height: 21px; }
+  @media (hover:hover) {
+    .dl-file-preview-dialog .award-login-dialog-header > button:hover { background: #eef5fb; color: var(--brand); }
+  }
+  .dl-file-preview-dialog .award-login-dialog-content { max-height: calc(84dvh - 52px); overflow-y: auto; padding: 14px; }
+  .dl-file-preview-dialog .dl-reference-preview { padding: 14px; font-size: 14px; line-height: 1.8; background: #f6f9fc; }
+  .dl-file-preview-dialog .dl-reference-preview p { margin: 0 0 14px; color: #425b72; }
+  .dl-file-preview-dialog iframe { height: 62dvh; }
+  .dl-file-preview-dialog .award-login-dialog-actions { position: sticky; bottom: -14px; margin: 14px -14px -14px; padding: 10px 14px; background: #fff; border-top: 1px solid var(--site-line); }
+  .dl-file-preview-dialog .award-login-dialog-actions .member-secondary { display: none; }
+  .dl-file-preview-dialog .award-login-dialog-actions:has(.member-primary) { justify-content: stretch; }
+  .dl-file-preview-dialog .award-login-dialog-actions .member-primary { width: 100%; min-height: 44px; }
+
+  /* Keep a single fixed announcement compact and make sure it never turns into a second page header. */
+  .gpma-notice-stack { max-height: 40px; overflow: hidden; }
+  .gpma-notice-stack .gpma-notice-fixed { height: 40px; }
+  .gpma-notice-stack .shell { width: calc(100% - 20px); height: 39px; min-height: 39px; gap: 6px; }
+  .gpma-notice-stack .shell > span { flex: 0 0 auto; font-size: 10px; }
+  .gpma-notice-stack .shell > button:first-of-type { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .gpma-notice-stack .shell > button:first-of-type strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  /* Application attachments keep the filename readable and move metadata/actions to their own row. */
+  .gpma-detail-page-content .gpma-detail-files { gap: 8px; }
+  .gpma-detail-page-content .gpma-detail-files > div {
+    display: grid; grid-template-columns: 24px minmax(0,1fr) auto; align-items: center;
+    gap: 6px 10px; padding: 12px; border-style: solid; background: #fbfdff;
+  }
+  .gpma-detail-page-content .gpma-detail-files > div > svg { grid-column: 1; grid-row: 1 / span 2; align-self: start; margin-top: 2px; color: var(--brand); }
+  .gpma-detail-page-content .gpma-record-file-name { grid-column: 2 / -1; display: flex; gap: 5px; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+  .gpma-detail-page-content .gpma-detail-files small { grid-column: 2; font-size: 12px; }
+  .gpma-detail-page-content .gpma-record-file-status { grid-column: 2; justify-self: start; font-size: 11px; }
+  .gpma-detail-page-content .gpma-detail-files button { grid-column: 3; grid-row: 2 / span 2; min-width: 48px; min-height: 44px; margin: 0; padding: 0 6px; }
+
+  /* Notice detail: article hierarchy and touch targets match mobile reading patterns. */
+  .gpma-message-main .news-page-content { padding: 16px 14px 20px; }
+  .gpma-message-detail-head { padding-bottom: 14px; margin-bottom: 14px; }
+  .gpma-message-detail-head .gpma-message-title-row { display: flex; gap: 6px; margin-bottom: 10px; }
+  .gpma-message-detail-head h1 { flex-basis: 100%; font-size: 20px; line-height: 1.45; }
+  .gpma-message-detail-meta { display: grid; grid-template-columns: 1fr; gap: 5px; font-size: 12px; line-height: 1.55; }
+  .gpma-message-detail-meta span + span::before { content: none; }
+  .gpma-message-main .gpma-notice-article .gpma-message-cover { max-height: none; aspect-ratio: 16/9; object-fit: cover; margin-bottom: 16px; }
+  .gpma-message-body { margin-bottom: 14px; font-size: 15px; line-height: 1.75; }
+  .gpma-message-detail-actions { gap: 10px; padding-top: 14px; }
+  .gpma-message-action-buttons { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; width: 100%; }
+  .gpma-message-action-buttons :is(a,button) { min-height: 44px; padding: 7px 8px; font-size: 13px; text-align: center; }
+  .gpma-message-public-tip { font-size: 11px; line-height: 1.5; }
+
+  /* Compact mobile footer: retain information but remove the desktop-scale block. */
+  .sections-root .site-footer .shell { width: calc(100% - 28px); padding: 22px 0 10px; }
+  .sections-root .site-footer .footer-main { gap: 18px !important; }
+  .sections-root .site-footer .row-fluid { display: grid; grid-template-columns: 72px minmax(0,1fr); gap: 12px; }
+  .sections-root .site-footer .row-fluid [class*=span] img { width: 72px !important; height: 72px !important; object-fit: contain; }
+  .sections-root .site-footer .row-fluid .span9 { padding: 0; border: 0; }
+  .sections-root .site-footer h4 { margin-bottom: 8px; font-size: 15px; }
+  .sections-root .site-footer h5, .sections-root .site-footer p, .sections-root .site-footer .footer-map-links a { font-size: 11px; line-height: 1.55; }
+  .sections-root .site-footer p { margin: 3px 0; }
+  .sections-root .site-footer .footer-copy .span9 p:nth-of-type(3) { display: none; }
+  .sections-root .site-footer .footer-map { padding: 14px 0 0; border: 0; border-top: 1px solid #ffffff35; }
+  .sections-root .site-footer .footer-map h4 { font-size: 15px; }
+  .sections-root .site-footer .footer-map-links { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px 12px; }
+  .sections-root .site-footer .footer-map-links a { min-height: 30px; display: flex; align-items: center; }
+  .sections-root .site-footer .footer-bottom .shell { min-height: 36px; padding: 0; font-size: 10px; text-align: center; }
+}

@@ -77,6 +77,8 @@
 .dl-compact-heading > span { color: var(--site-muted); font-size: 13px; }
 .dl-compact-heading .dl-file-count { margin-inline-start: auto; }
 .dl-compact-toolbar, .dl-category-filters, .dl-compact-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dl-category-scroll { display: contents; }
+.dl-swipe-hint { display: none; }
 .dl-compact-toolbar { justify-content: space-between; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--site-line); }
 .dl-content .dl-category-filter { min-height: 34px; padding: 4px 8px; border: 1px solid var(--site-line); border-radius: 3px; background: #fff; color: var(--brand); font-size: 13px; white-space: nowrap; }
 .dl-category-filter span { margin-inline-start: 2px; font-size: 12px; }
@@ -100,6 +102,7 @@
 }
 
 .dl-file-copy .dl-file-title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; overflow-wrap: anywhere; }
+.dl-file-badges { display:flex; flex-wrap:wrap; align-items:center; gap:5px; margin:0 0 5px; }
 .dl-file-summary { margin: 0 0 4px; font-size: 13px; line-height: 1.5; color: var(--dl-ink); overflow-wrap: anywhere; }
 .dl-file-year { padding: 0 5px; background: #f3f7fa; border: 1px solid var(--dl-line); color: var(--dl-muted); font-size: 12px; font-weight: 400; }
 .dl-file-note { color: #825815; }

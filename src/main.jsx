@@ -32,6 +32,7 @@ await import('./siteTheme.css');
 await import('./mobile.css');
 await import('./gpmaUpdates.css');
 await import('./siteSelect.css');
+await import('./mobileRefinements.css');
 createRoot(document.getElementById('root')).render(<React.StrictMode><App /><SiteAnnouncement /></React.StrictMode>);
 
 }
