@@ -1,5 +1,9 @@
 # Prototype Instructions
 
+## v85 当前执行入口
+
+后续人工或 AI 开发必须先完整阅读根目录 `AI开发交接与实施规范-v85.md`。该文档整合当前有效的视觉、响应式、交互、业务边界和验收规则；本文件后续时间线仅用于追溯。冲突时，以用户最新明确要求及该规范为准。
+
 Run the local server yourself and open the preview in the browser available to this environment. Do not give the user server-start instructions when you can run it.
 
 Before making substantial visual changes, use the Product Design plugin's `get-context` skill when the visual source is unclear or no longer matches the current goal. When the user gives durable prototype-specific design feedback, preferences, or decisions, record them in `AGENTS.md`.
