@@ -142,7 +142,7 @@ export function App() {
       <PublicSiteHeader activePage="会员服务"/>
       <main className="sections-main"><div className="news-page-main">
         <SiteBreadcrumb><a href="/">首页</a><span>›</span><a href="/?page=application-catalog">会员服务</a><span>›</span><strong>会员资料</strong></SiteBreadcrumb>
-        <div className="news-page-layout"><SiteSidebar title="会员服务" items={sidebarItems}/><MemberProfile member={member}/></div>
+        <div className="news-page-layout"><SiteSidebar title="会员服务" items={sidebarItems} value="membership"/><MemberProfile member={member}/></div>
       </div></main>
       <div dangerouslySetInnerHTML={{__html:publicFooter}}/>
     </div>;
@@ -150,7 +150,7 @@ export function App() {
   return <div className="sections-root member-page">
     <PublicSiteHeader activePage="会员服务" />
     <main className="sections-main"><div className="news-page-main"><SiteBreadcrumb><a href="/">首页</a><span>›</span><span>会员服务</span><span>›</span><strong>{title}</strong></SiteBreadcrumb><div className="news-page-layout">
-    <SiteSidebar title="会员服务" items={sidebarItems} value="apply" />
+    <SiteSidebar title="会员服务" items={sidebarItems} value="membership" />
     <section className={isLogin ? "news-page-content member-page-content gpma-login-card" : isRegister ? "news-page-content member-page-content gpma-login-card gpma-register-card" : "news-page-content member-page-content"} aria-labelledby="member-page-title"><header><h1 id="member-page-title">{title}</h1></header>{!isAuth && !recoveryTitle && <MemberApplicationTabs member={member} active="account" returnTo={returnTo} />}<div className={`member-page-body${isLogin ? ' gpma-login-body' : ''}${isRegister ? ' member-registration-body' : ''}${recoveryTitle ? ' gpma-password-recovery-body' : !isAuth && !isJoin ? ' member-account-body' : ''}`}>
     {recoveryTitle ? <PasswordRecovery view={view} member={member} returnTo={returnTo} onResult={setToast} /> : isAuth ? <><form className={`member-auth-form${isRegister ? ' member-registration-form' : ''}`} onSubmit={submit} noValidate={isRegister}>
 
