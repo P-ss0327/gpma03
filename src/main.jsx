@@ -23,11 +23,12 @@ const params = new URLSearchParams(location.search);
 const downloadRoute = params.get('page') === 'downloads' || location.pathname === '/list-ba99d6c97a6442e8b0c8e4cc1403e83a.html';
 const partyRoute = params.get('page') === 'party' || Boolean(partyPathSections[location.pathname]);
 async function boot() {
+const memberApplicationRoute = params.get('page') === 'member-application';
 const memberRoute = ['member-login', 'member-register', 'member-center', 'member-join', 'member-forgot', 'member-reset', 'member-change-password'].includes(params.get('page'));
 const applicationRoute = ['application-catalog', 'award-catalog', 'application-form', 'applications', 'application-detail', 'member-join'].includes(params.get('page'));
 const noticeRoute = ['messages', 'notice-detail'].includes(params.get('page'));
-const { App } = noticeRoute ? await import('./NoticeCenter.jsx') : standardsRoute ? await import('./StandardsPage.jsx') : params.get('page') === 'search' ? await import('./SearchPage.jsx') : migratedRoute ? await import('./MigratedColumnPage.jsx') : partyRoute ? await import('./PartyPage.jsx') : params.get('page') === 'member' ? await import('./MemberShowcasePage.jsx') : applicationRoute ? await import('./ApplicationsPage.jsx') : memberRoute ? await import('./MemberPage.jsx') : downloadRoute ? await import('./DownloadsPage.jsx') : await import('./App.jsx');
-if (!noticeRoute && !standardsRoute && params.get('page') !== 'search' && !migratedRoute && !partyRoute && params.get('page') !== 'member' && !downloadRoute && !memberRoute && !applicationRoute) await import('./styles.css');
+const { App } = memberApplicationRoute ? await import('./MemberApplicationPage.jsx') : noticeRoute ? await import('./NoticeCenter.jsx') : standardsRoute ? await import('./StandardsPage.jsx') : params.get('page') === 'search' ? await import('./SearchPage.jsx') : migratedRoute ? await import('./MigratedColumnPage.jsx') : partyRoute ? await import('./PartyPage.jsx') : params.get('page') === 'member' ? await import('./MemberShowcasePage.jsx') : applicationRoute ? await import('./ApplicationsPage.jsx') : memberRoute ? await import('./MemberPage.jsx') : downloadRoute ? await import('./DownloadsPage.jsx') : await import('./App.jsx');
+if (!memberApplicationRoute && !noticeRoute && !standardsRoute && params.get('page') !== 'search' && !migratedRoute && !partyRoute && params.get('page') !== 'member' && !downloadRoute && !memberRoute && !applicationRoute) await import('./styles.css');
 await import('./siteTheme.css');
 await import('./mobile.css');
 await import('./gpmaUpdates.css');
