@@ -81,11 +81,11 @@ export const siteNavigation = [
   },
   {
     "label": "会员服务",
-    "href": "/?page=application-catalog",
+    "href": "/?page=member-application",
     "children": [
       {
-        "label": "在线申请",
-        "href": "/?page=application-catalog"
+        "label": "会员申请",
+        "href": "/?page=member-application"
       },
       {
         "label": "会员风采",
